@@ -12,7 +12,6 @@
   overflow: hidden;
   background: $color-superficie;
   border: $borde-fino;
-  border-top: 4px solid $color-cuero;
   border-radius: $radio-md;
   box-shadow: $sombra-suave;
   transition: transform $transicion, box-shadow $transicion;
@@ -46,7 +45,7 @@
   }
 
   &__dorsal {
-    font-family: $fuente-tecnica;
+    font-family: $fuente-datos;
     font-size: $texto-sm;
     color: $color-texto-suave;
   }
@@ -73,10 +72,9 @@
   }
 
   &__etiqueta {
-    font-family: $fuente-tecnica;
+    font-family: $fuente-datos;
     font-size: $texto-xs;
     font-weight: $peso-normal;
-    text-transform: uppercase;
     color: $color-texto-suave;
   }
 

@@ -21,6 +21,7 @@ body {
   line-height: $interlineado-texto;
   color: $color-texto;
   background-color: $color-fondo;
+  font-variant-numeric: tabular-nums;
 }
 
 h1,
@@ -29,8 +30,10 @@ h3,
 h4 {
   margin: 0 0 $espacio-4;
   font-family: $fuente-titulos;
-  font-weight: $peso-negrita;
+  font-weight: $peso-titulos;
+  font-stretch: $anchura-titulos;
   line-height: $interlineado-titulos;
+  letter-spacing: -0.01em;
   color: $color-verde-oscuro;
 }
 
@@ -93,7 +96,7 @@ svg {
 
   --fuente-titulos: #{$fuente-titulos};
   --fuente-texto: #{$fuente-texto};
-  --fuente-tecnica: #{$fuente-tecnica};
+  --fuente-datos: #{$fuente-datos};
   --espacio-1: #{$espacio-1};
   --espacio-2: #{$espacio-2};
   --espacio-3: #{$espacio-3};

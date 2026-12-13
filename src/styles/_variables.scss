@@ -30,7 +30,7 @@ $color-laton: #d9b45a;
 
 // Neutros
 $color-marfil: #f6f1e7;
-$color-papel: #fffdf8;
+$color-papel: #ffffff;
 $color-tinta: #1d1b18;
 $color-tinta-suave: #4a453e;
 $color-blanco: #ffffff;
@@ -41,14 +41,14 @@ $color-error: #a3202f;
 $color-aviso: #8a5a00;
 
 // Roles semánticos
-$color-fondo: $color-marfil;
+$color-fondo: $color-blanco;
 $color-superficie: $color-papel;
 $color-texto: $color-tinta;
 $color-texto-suave: $color-tinta-suave;
 $color-primario: $color-verde-carreras;
 $color-secundario: $color-burdeos;
 $color-acento: $color-cuero;
-$color-borde: #d8cfbf;
+$color-borde: #d5d9dd;
 $color-foco: $color-burdeos;
 $color-foco-oscuro: $color-laton;
 
@@ -69,13 +69,17 @@ $paleta: (
 );
 
 // ---------- Tipografía ----------
-$fuente-titulos: 'Playfair Display', Georgia, 'Times New Roman', serif;
-$fuente-texto: 'Source Sans 3', 'Segoe UI', Arial, sans-serif;
-$fuente-tecnica: 'IBM Plex Mono', 'Courier New', monospace;
+// Archivo: grotesca de origen tipográfico clásico. En versión ancha y gruesa
+// recuerda a las placas de rally y la rotulación de los años 60.
+$fuente-titulos: 'Archivo', 'Arial Black', Arial, sans-serif;
+$fuente-texto: 'Archivo', 'Segoe UI', Arial, sans-serif;
+$fuente-datos: $fuente-texto; // datos técnicos con cifras tabulares
+$anchura-titulos: 118%; // eje "wdth" de Archivo (62–125 %)
 
 $peso-normal: 400;
 $peso-medio: 600;
 $peso-negrita: 700;
+$peso-titulos: 800;
 
 // Escala tipográfica (ratio 1.25, base 16px)
 $texto-xs: 0.8rem;
@@ -87,7 +91,7 @@ $texto-xl: 1.953rem;
 $texto-2xl: 2.441rem;
 $texto-3xl: 3.052rem;
 
-$interlineado-titulos: 1.2;
+$interlineado-titulos: 1.05;
 $interlineado-texto: 1.6;
 
 // ---------- Espaciados (múltiplos de 4px) ----------

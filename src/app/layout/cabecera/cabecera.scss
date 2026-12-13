@@ -8,7 +8,6 @@
   z-index: 50;
   color: $color-marfil;
   background-color: $color-verde-carreras;
-  border-bottom: 4px solid $color-cromo;
   box-shadow: $sombra-media;
 
   // Sobre fondo verde el foco se pinta en latón para mantener el contraste
@@ -54,10 +53,8 @@
   }
 
   &__subtitulo {
-    font-family: $fuente-tecnica;
+    font-family: $fuente-datos;
     font-size: 0.7rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
     color: $color-cromo;
   }
 
@@ -114,7 +111,6 @@
     display: block;
     padding: $espacio-3 $espacio-3;
     font-weight: $peso-medio;
-    letter-spacing: 0.03em;
     color: $color-marfil;
     text-decoration: none;
     border-bottom: 2px solid transparent;

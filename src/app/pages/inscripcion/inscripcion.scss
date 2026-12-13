@@ -21,7 +21,6 @@
     padding: $espacio-5 $espacio-4;
     background: $color-superficie;
     border: $borde-fino;
-    border-top: 4px solid $color-verde-carreras;
     border-radius: $radio-md;
   }
 
@@ -29,7 +28,8 @@
     padding: 0 $espacio-2;
     font-family: $fuente-titulos;
     font-size: $texto-lg;
-    font-weight: $peso-negrita;
+    font-weight: $peso-titulos;
+    font-stretch: $anchura-titulos;
     color: $color-verde-oscuro;
   }
 

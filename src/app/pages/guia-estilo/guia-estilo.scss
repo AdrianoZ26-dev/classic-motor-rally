@@ -20,7 +20,7 @@
 
   &__ancla {
     padding: $espacio-1 $espacio-3;
-    font-family: $fuente-tecnica;
+    font-family: $fuente-datos;
     font-size: $texto-sm;
     text-decoration: none;
     border-radius: $radio-redondo;
@@ -31,7 +31,7 @@
   &__bloque {
     margin-top: $espacio-7;
     padding-top: $espacio-5;
-    border-top: 2px solid $color-cuero-claro;
+    border-top: $borde-fino;
     scroll-margin-top: 160px;
   }
 
@@ -61,7 +61,7 @@
   }
 
   &__ancho {
-    font-family: $fuente-tecnica;
+    font-family: $fuente-datos;
   }
 
   @include desde(tablet) {
@@ -111,7 +111,7 @@
 
   &__hex,
   &__contraste {
-    font-family: $fuente-tecnica;
+    font-family: $fuente-datos;
     font-size: $texto-sm;
   }
 
@@ -147,20 +147,19 @@
     margin-bottom: $espacio-2;
     font-size: $texto-xl;
 
-    &--titulos { font-family: $fuente-titulos; font-weight: $peso-negrita; }
+    &--titulos { font-family: $fuente-titulos; font-weight: $peso-titulos; font-stretch: $anchura-titulos; }
     &--texto { font-family: $fuente-texto; }
-    &--tecnica { font-family: $fuente-tecnica; }
+    &--tecnica { font-family: $fuente-datos; font-variant-numeric: tabular-nums; }
   }
 
   &__escala {
     padding: $espacio-5;
     background: $color-papel;
-    border-left: 6px solid $color-verde-carreras;
   }
 
   &__token {
     display: block;
-    font-family: $fuente-tecnica;
+    font-family: $fuente-datos;
     font-size: $texto-xs;
     font-weight: $peso-normal;
     color: $color-texto-suave;
@@ -171,8 +170,7 @@
   }
 
   &__tecnico {
-    font-family: $fuente-tecnica;
-    letter-spacing: 0.1em;
+    font-family: $fuente-datos;
     color: $color-burdeos;
   }
 

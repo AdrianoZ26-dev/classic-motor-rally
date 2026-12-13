@@ -106,7 +106,7 @@ Las fotos de los vehículos proceden de **Wikimedia Commons** y se usan según s
 - **Claude Code (modelo Claude Opus 5.5, de Anthropic)**, asistente de programación con IA usado desde la terminal.
 - Documentación oficial de Angular (angular.dev), MDN Web Docs y las pautas WCAG 2.2 del W3C.
 - Wikimedia Commons (fotografías de los vehículos, con licencias Creative Commons).
-- Google Fonts (Playfair Display, Source Sans 3 e IBM Plex Mono) y OpenStreetMap (mapa embebido).
+- Google Fonts (Archivo, con su eje de anchura variable) y OpenStreetMap (mapa embebido).
 
 **Áreas del código en las que ayudó la IA**
 

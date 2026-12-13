@@ -33,7 +33,7 @@
   }
 
   &__anio {
-    font-family: $fuente-tecnica;
+    font-family: $fuente-datos;
     color: $color-burdeos;
   }
 
@@ -75,9 +75,7 @@
   }
 
   &__subtitulo {
-    padding-bottom: $espacio-2;
     font-size: $texto-lg;
-    border-bottom: 2px solid $color-cuero-claro;
   }
 
   @include desde(tablet) {
@@ -122,7 +120,7 @@
   }
 
   &__anio {
-    font-family: $fuente-tecnica;
+    font-family: $fuente-datos;
     font-weight: $peso-medio;
     color: $color-burdeos;
   }

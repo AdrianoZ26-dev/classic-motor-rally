@@ -10,7 +10,7 @@
 
   &__contador {
     margin-bottom: $espacio-4;
-    font-family: $fuente-tecnica;
+    font-family: $fuente-datos;
     font-size: $texto-sm;
     color: $color-texto-suave;
   }
@@ -45,9 +45,8 @@
   flex-direction: column;
   gap: $espacio-4;
   padding: $espacio-5;
-  background: $color-superficie;
-  border: $borde-fino;
-  border-left: 6px solid $color-verde-carreras;
+  background: $color-cromo-claro;
+  border: 0;
   border-radius: $radio-md;
 
   &__titulo {
@@ -56,7 +55,7 @@
   }
 
   &__salida {
-    font-family: $fuente-tecnica;
+    font-family: $fuente-datos;
     color: $color-burdeos;
   }
 

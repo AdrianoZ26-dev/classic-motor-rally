@@ -38,8 +38,8 @@ export class GuiaEstilo {
     { token: 'cromo', nombre: '$color-cromo', uso: 'Botón cromado, marcos' },
     { token: 'cromo-oscuro', nombre: '$color-cromo-oscuro', uso: 'Bordes de controles' },
     { token: 'laton', nombre: '$color-laton', uso: 'Foco y destacados sobre fondo oscuro' },
-    { token: 'marfil', nombre: '$color-marfil', uso: 'Fondo de página' },
-    { token: 'papel', nombre: '$color-papel', uso: 'Superficies (tarjetas, formularios)' },
+    { token: 'marfil', nombre: '$color-marfil', uso: 'Texto claro sobre fondos oscuros' },
+    { token: 'papel', nombre: '$color-papel', uso: 'Fondo de página y superficies' },
     { token: 'tinta', nombre: '$color-tinta', uso: 'Texto principal, pie de página' },
   ];
 

@@ -68,7 +68,7 @@
   &__hora {
     align-self: start;
     padding: $espacio-1;
-    font-family: $fuente-tecnica;
+    font-family: $fuente-datos;
     font-weight: $peso-medio;
     text-align: center;
     color: $color-blanco;
@@ -139,7 +139,7 @@
   }
 
   &__punto {
-    font-family: $fuente-tecnica;
+    font-family: $fuente-datos;
     font-size: 15px;
     font-weight: $peso-negrita;
   }
@@ -217,8 +217,7 @@
   }
 
   &__celda--cabecera {
-    font-family: $fuente-tecnica;
-    text-transform: uppercase;
+    font-family: $fuente-datos;
     color: $color-marfil;
     background: $color-verde-carreras;
   }

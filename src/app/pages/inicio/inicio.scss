@@ -5,7 +5,6 @@
 .portada {
   color: $color-marfil;
   background:
-    radial-gradient(circle at 80% 20%, rgba($color-laton, 0.18), transparent 45%),
     linear-gradient(135deg, $color-verde-oscuro, $color-verde-carreras 60%, $color-verde-claro);
 
   &__contenedor {
@@ -17,20 +16,13 @@
   }
 
   &__antetitulo {
-    font-family: $fuente-tecnica;
+    font-family: $fuente-datos;
     font-size: $texto-sm;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
     color: $color-laton;
   }
 
   &__titulo {
     color: $color-marfil;
-  }
-
-  &__resalte {
-    display: block;
-    color: $color-laton;
   }
 
   &__descripcion {
@@ -68,7 +60,7 @@
 
   &__pie-imagen {
     padding-top: $espacio-2;
-    font-family: $fuente-tecnica;
+    font-family: $fuente-datos;
     font-size: $texto-xs;
     text-align: center;
     color: $color-tinta;
@@ -87,7 +79,7 @@
   @include desde(escritorio) {
     &__contenedor { padding-block: $espacio-8; }
 
-    &__titulo { font-size: 3.8rem; }
+    &__titulo { font-size: 3.4rem; }
   }
 }
 

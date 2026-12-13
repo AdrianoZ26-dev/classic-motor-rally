@@ -32,11 +32,8 @@
 
   &__antetitulo {
     margin-bottom: $espacio-2;
-    font-family: $fuente-tecnica;
-    font-size: $texto-sm;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    color: $color-cuero;
+    font-weight: $peso-medio;
+    color: $color-burdeos;
   }
 
   &__titulo {
@@ -54,7 +51,7 @@
   }
 
   &--cuero {
-    background-color: #efe4d3;
+    background-color: $color-cromo-claro;
   }
 
   @include desde(escritorio) {
@@ -74,10 +71,8 @@
 .insignia {
   display: inline-block;
   padding: 2px $espacio-2;
-  font-family: $fuente-tecnica;
   font-size: $texto-xs;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
+  font-weight: $peso-medio;
   color: $color-blanco;
   background: $color-verde-carreras;
   border-radius: $radio-sm;
@@ -156,21 +151,21 @@
 
 // Mensaje de alerta
 .alerta {
-  padding: $espacio-4;
-  border-left: 6px solid $color-verde-carreras;
+  padding: $espacio-4 $espacio-5;
+  color: $color-verde-oscuro;
   background: #e3eee7;
-  border-radius: $radio-sm;
+  border-radius: $radio-md;
 
   &__titulo {
     margin-bottom: $espacio-1;
-    font-family: $fuente-titulos;
     font-size: $texto-md;
+    font-weight: $peso-negrita;
     color: inherit;
   }
 
-  &--exito { border-color: $color-exito; background: #e3eee7; }
-  &--error { border-color: $color-error; background: #f6e3e5; }
-  &--aviso { border-color: $color-aviso; background: #f7ecd6; }
+  &--exito { color: $color-exito; background: #e3eee7; }
+  &--error { color: $color-error; background: #f6e3e5; }
+  &--aviso { color: $color-aviso; background: #f7ecd6; }
 }
 
 // Lista de datos técnicos (definiciones)
@@ -189,9 +184,7 @@
   }
 
   &__nombre {
-    font-family: $fuente-tecnica;
     font-size: $texto-sm;
-    text-transform: uppercase;
     color: $color-texto-suave;
   }
 

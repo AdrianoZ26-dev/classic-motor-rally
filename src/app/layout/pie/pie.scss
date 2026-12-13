@@ -4,7 +4,6 @@
 .pie {
   color: $color-cromo-claro;
   background: $color-tinta;
-  border-top: 6px solid $color-cuero;
 
   &__contenedor {
     @include contenedor;
@@ -43,7 +42,7 @@
   &__legal {
     margin: 0;
     padding: $espacio-3 $espacio-4;
-    font-family: $fuente-tecnica;
+    font-family: $fuente-datos;
     font-size: $texto-xs;
     text-align: center;
     border-top: 1px solid $color-tinta-suave;
