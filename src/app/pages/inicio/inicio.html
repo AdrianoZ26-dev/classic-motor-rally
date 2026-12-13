@@ -1,0 +1,116 @@
+<!-- Banner principal -->
+<section class="portada" aria-labelledby="portada-titulo">
+  <div class="portada__contenedor">
+    <div class="portada__texto">
+      <p class="portada__antetitulo">Sierra de Guadarrama · 15 de mayo de 2027</p>
+      <h1 class="portada__titulo" id="portada-titulo">
+        I Rally &amp; Concentración Histórica <span class="portada__resalte">Classic Motor</span>
+      </h1>
+      <p class="portada__descripcion">
+        Una jornada de regularidad por los puertos de la sierra madrileña reservada a
+        automóviles con historia: cromo, cuero y la precisión del cronómetro.
+      </p>
+      <div class="portada__acciones">
+        <a class="boton boton--secundario" routerLink="/inscripcion">Inscribe tu vehículo</a>
+        <a class="boton boton--cromado" routerLink="/itinerario">Ver el programa</a>
+      </div>
+    </div>
+    <figure class="portada__figura">
+      <img
+        class="portada__imagen"
+        src="img/vehiculos/jaguar-e-type-1961.svg"
+        alt="Ilustración lateral de un Jaguar E-Type verde carreras de 1961 con el dorsal 7"
+        width="400"
+        height="200"
+      />
+      <figcaption class="portada__pie-imagen">Jaguar E-Type Serie 1 · 1961 · Dorsal 7</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- Cifras del evento -->
+<section class="cifras" aria-label="El evento en cifras">
+  <ul class="cifras__lista">
+    <li class="cifras__elemento">
+      <span class="cifras__valor">{{ totalVehiculos() }}</span>
+      <span class="cifras__texto">vehículos inscritos</span>
+    </li>
+    <li class="cifras__elemento">
+      <span class="cifras__valor">{{ kmTotales() | number: '1.0-1' }}</span>
+      <span class="cifras__texto">kilómetros de ruta</span>
+    </li>
+    <li class="cifras__elemento">
+      <span class="cifras__valor">{{ tramos() }}</span>
+      <span class="cifras__texto">tramos de regularidad</span>
+    </li>
+    <li class="cifras__elemento">
+      <span class="cifras__valor">1929</span>
+      <span class="cifras__texto">el coche más veterano</span>
+    </li>
+  </ul>
+</section>
+
+<!-- Vehículos destacados -->
+<section class="seccion" aria-labelledby="destacados-titulo">
+  <div class="seccion__contenedor">
+    <p class="seccion__antetitulo">Parrilla de salida</p>
+    <h2 class="seccion__titulo" id="destacados-titulo">Vehículos destacados</h2>
+    <p class="seccion__intro">
+      Una selección de las joyas que tomarán la salida. Consulta el catálogo completo
+      para ver todas las fichas técnicas.
+    </p>
+
+    <div class="destacados">
+      @for (vehiculo of destacados(); track vehiculo.id) {
+        <app-vehiculo-tarjeta class="destacados__elemento" [vehiculo]="vehiculo" />
+      } @empty {
+        <p class="destacados__cargando">Cargando vehículos…</p>
+      }
+    </div>
+
+    <a class="boton" routerLink="/catalogo">Ver el catálogo completo</a>
+  </div>
+</section>
+
+<!-- Localización y punto de encuentro -->
+<section class="seccion seccion--cuero" aria-labelledby="ubicacion-titulo">
+  <div class="seccion__contenedor ubicacion">
+    <div class="ubicacion__info">
+      <p class="seccion__antetitulo">Punto de encuentro</p>
+      <h2 class="seccion__titulo" id="ubicacion-titulo">Dónde empieza todo</h2>
+      @if (programa(); as p) {
+        <p class="ubicacion__lugar">{{ p.puntoEncuentro.nombre }}</p>
+        <address class="ubicacion__direccion">{{ p.puntoEncuentro.direccion }}</address>
+        <dl class="dato-tecnico ubicacion__datos">
+          <div class="dato-tecnico__fila">
+            <dt class="dato-tecnico__nombre">Fecha</dt>
+            <dd class="dato-tecnico__valor">{{ p.fecha | date: 'fullDate' }}</dd>
+          </div>
+          <div class="dato-tecnico__fila">
+            <dt class="dato-tecnico__nombre">Acreditación</dt>
+            <dd class="dato-tecnico__valor">08:00 h</dd>
+          </div>
+          <div class="dato-tecnico__fila">
+            <dt class="dato-tecnico__nombre">Coordenadas</dt>
+            <dd class="dato-tecnico__valor">{{ p.puntoEncuentro.lat }}, {{ p.puntoEncuentro.lon }}</dd>
+          </div>
+        </dl>
+      }
+      <a
+        class="boton boton--secundario"
+        href="https://www.openstreetmap.org/?mlat=40.5891&mlon=-4.1477#map=16/40.5891/-4.1477"
+        target="_blank"
+        rel="noopener"
+      >Abrir mapa ampliado<span class="solo-lectores"> (se abre en una pestaña nueva)</span></a>
+    </div>
+
+    <div class="ubicacion__mapa">
+      <iframe
+        class="ubicacion__iframe"
+        title="Mapa interactivo de OpenStreetMap con el punto de encuentro en la explanada del Monasterio de El Escorial"
+        src="https://www.openstreetmap.org/export/embed.html?bbox=-4.1580%2C40.5840%2C-4.1374%2C40.5942&amp;layer=mapnik&amp;marker=40.5891%2C-4.1477"
+        loading="lazy"
+      ></iframe>
+    </div>
+  </div>
+</section>

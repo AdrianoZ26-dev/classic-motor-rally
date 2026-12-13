@@ -1,0 +1,19 @@
+@let v = vehiculo();
+<article class="tarjeta">
+  <img class="tarjeta__imagen" [src]="v.imagen" [alt]="v.imagenAlt" width="400" height="200" loading="lazy" />
+  <div class="tarjeta__cuerpo">
+    <p class="tarjeta__meta">
+      <span class="insignia">{{ v.categoria }}</span>
+      <span class="tarjeta__dorsal">Dorsal {{ v.dorsal }}</span>
+    </p>
+    <h3 class="tarjeta__titulo">{{ v.marca }} {{ v.modelo }}</h3>
+    <ul class="tarjeta__datos">
+      <li class="tarjeta__dato"><span class="tarjeta__etiqueta">Año</span> {{ v.anio }}</li>
+      <li class="tarjeta__dato"><span class="tarjeta__etiqueta">Potencia</span> {{ v.potenciaCv }} CV</li>
+      <li class="tarjeta__dato"><span class="tarjeta__etiqueta">Cilindrada</span> {{ v.cilindradaCc | number: '1.0-0' }} cc</li>
+    </ul>
+    <a class="boton boton--contorno boton--pequeno tarjeta__enlace" [routerLink]="['/catalogo', v.id]">
+      Ficha técnica<span class="solo-lectores"> del {{ v.marca }} {{ v.modelo }}</span>
+    </a>
+  </div>
+</article>

@@ -1,0 +1,187 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+// ---------- Bloque "portada" (banner principal) ----------
+.portada {
+  color: $color-marfil;
+  background:
+    radial-gradient(circle at 80% 20%, rgba($color-laton, 0.18), transparent 45%),
+    linear-gradient(135deg, $color-verde-oscuro, $color-verde-carreras 60%, $color-verde-claro);
+
+  &__contenedor {
+    @include contenedor;
+    display: flex;
+    flex-direction: column;
+    gap: $espacio-6;
+    padding-block: $espacio-7;
+  }
+
+  &__antetitulo {
+    font-family: $fuente-tecnica;
+    font-size: $texto-sm;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: $color-laton;
+  }
+
+  &__titulo {
+    color: $color-marfil;
+  }
+
+  &__resalte {
+    display: block;
+    color: $color-laton;
+  }
+
+  &__descripcion {
+    max-width: 55ch;
+    font-size: $texto-md;
+    color: $color-cromo-claro;
+  }
+
+  &__acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $espacio-3;
+  }
+
+  &__figura {
+    margin: 0;
+    padding: $espacio-2;
+    background: linear-gradient(180deg, $color-cromo-claro, $color-cromo-oscuro);
+    border-radius: $radio-lg;
+    box-shadow: $sombra-media;
+  }
+
+  &__imagen {
+    width: 100%;
+    border-radius: $radio-md;
+  }
+
+  &__pie-imagen {
+    padding-top: $espacio-2;
+    font-family: $fuente-tecnica;
+    font-size: $texto-xs;
+    text-align: center;
+    color: $color-tinta;
+  }
+
+  @include desde(tablet) {
+    &__contenedor {
+      flex-direction: row;
+      align-items: center;
+    }
+
+    &__texto,
+    &__figura { flex: 1; }
+  }
+
+  @include desde(escritorio) {
+    &__contenedor { padding-block: $espacio-8; }
+
+    &__titulo { font-size: 3.8rem; }
+  }
+}
+
+// ---------- Bloque "cifras" ----------
+.cifras {
+  background: $color-burdeos;
+  color: $color-marfil;
+
+  &__lista {
+    @include contenedor;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: $espacio-4;
+    margin-block: 0;
+    padding-block: $espacio-5;
+    list-style: none;
+  }
+
+  &__elemento {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  &__valor {
+    font-family: $fuente-titulos;
+    font-size: $texto-xl;
+    font-weight: $peso-negrita;
+    color: $color-laton;
+  }
+
+  &__texto {
+    font-size: $texto-sm;
+  }
+
+  @include desde(tablet) {
+    &__lista { grid-template-columns: repeat(4, 1fr); }
+  }
+}
+
+// ---------- Bloque "destacados" (rejilla de tarjetas) ----------
+.destacados {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $espacio-5;
+  margin-block: $espacio-6;
+
+  @include desde(tablet) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  @include desde(escritorio) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+// ---------- Bloque "ubicacion" ----------
+.ubicacion {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $espacio-6;
+
+  &__lugar {
+    margin-bottom: $espacio-1;
+    font-family: $fuente-titulos;
+    font-size: $texto-md;
+    color: $color-burdeos;
+  }
+
+  &__direccion {
+    margin-bottom: $espacio-4;
+    font-style: normal;
+    color: $color-texto-suave;
+  }
+
+  &__datos {
+    margin-bottom: $espacio-5;
+    grid-template-columns: 1fr;
+  }
+
+  &__mapa {
+    min-height: 320px;
+    border: 6px solid $color-papel;
+    border-radius: $radio-md;
+    box-shadow: $sombra-media;
+  }
+
+  &__iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    min-height: 320px;
+    border: 0;
+  }
+
+  @include desde(tablet) {
+    grid-template-columns: 1fr 1fr;
+    align-items: stretch;
+  }
+
+  @include desde(escritorio) {
+    grid-template-columns: 2fr 3fr;
+  }
+}
