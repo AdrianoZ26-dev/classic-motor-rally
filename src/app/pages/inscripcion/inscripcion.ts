@@ -1,4 +1,4 @@
-import { Component, ElementRef, inject, signal } from '@angular/core';
+import { Component, ElementRef, Injector, afterNextRender, inject, signal } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import {
   antiguedadMinimaValidator,
@@ -23,6 +23,7 @@ interface ResumenInscripcion {
 export class Inscripcion {
   private readonly fb = inject(FormBuilder);
   private readonly host: ElementRef<HTMLElement> = inject(ElementRef);
+  private readonly injector = inject(Injector);
 
   protected readonly anioMaximo = new Date().getFullYear() - 30;
   protected readonly categorias = ['Preguerra', 'Roadster', 'Coupé', 'Berlina', 'Gran Turismo'];
@@ -81,9 +82,10 @@ export class Inscripcion {
     this.formulario.markAllAsTouched();
 
     if (this.formulario.invalid) {
-      // Lleva el foco al primer campo con error (accesibilidad)
-      queueMicrotask(() =>
-        this.host.nativeElement.querySelector<HTMLElement>('[aria-invalid="true"]')?.focus(),
+      // Tras repintar (ya con aria-invalid), lleva el foco al primer campo con error
+      afterNextRender(
+        () => this.host.nativeElement.querySelector<HTMLElement>('[aria-invalid="true"]')?.focus(),
+        { injector: this.injector },
       );
       return;
     }

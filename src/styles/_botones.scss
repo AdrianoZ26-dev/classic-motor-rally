@@ -104,3 +104,21 @@
     width: 100%;
   }
 }
+
+// Estados fijados (guía de estilo) sobre variantes: necesitan la misma
+// especificidad que la variante para no quedar anulados por ella.
+.boton--secundario.boton--hover {
+  background-color: $color-burdeos-oscuro;
+  border-color: $color-burdeos-oscuro;
+}
+
+.boton--contorno.boton--hover {
+  color: $color-blanco;
+  background-color: $color-verde-oscuro;
+}
+
+.boton--cromado.boton--hover {
+  color: $color-tinta;
+  background: $color-cromo;
+  border-color: $color-tinta-suave;
+}

@@ -226,3 +226,9 @@ thead .tabla-etapas__celda {
   color: $color-marfil;
   background: $color-verde-carreras;
 }
+
+// Halo claro alrededor de las etiquetas para que se lean sobre la línea
+.mapa-ruta__punto .mapa-ruta__etiqueta {
+  stroke: $color-papel;
+  stroke-width: 4px;
+}
