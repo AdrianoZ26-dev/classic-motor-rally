@@ -55,7 +55,15 @@
 
   &__imagen {
     width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
     border-radius: $radio-md;
+  }
+
+  &__credito {
+    display: block;
+    font-family: $fuente-texto;
+    font-size: 0.7rem;
   }
 
   &__pie-imagen {

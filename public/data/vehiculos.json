@@ -16,8 +16,8 @@
     "copiloto": "Clara Ruiz",
     "destacado": true,
     "descripcion": "Biplaza abierto de los «Bentley Boys», con capó largo sujeto por correas de cuero y faros de gran diámetro.",
-    "imagen": "img/vehiculos/bentley-4-5-litre-1929.svg",
-    "imagenAlt": "Ilustración lateral del Bentley 4½ Litre de 1929, biplaza de preguerra de color verde carreras, con el dorsal 3",
+    "imagen": "img/vehiculos/fotos/bentley-4-5-litre-1929.jpg",
+    "imagenAlt": "Bentley 4½ Litre verde oscuro de 1929 con el compresor delante del radiador y grandes faros, sobre grava",
     "historial": [
       {
         "anio": 1929,
@@ -35,7 +35,13 @@
         "anio": 2019,
         "hito": "Premio a la mejor conservación en la Concentración de Aranjuez."
       }
-    ]
+    ],
+    "credito": {
+      "autor": "DeFacto",
+      "licencia": "CC BY-SA 4.0",
+      "urlLicencia": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Bentley_4%C2%BD_Litre_1929.jpg"
+    }
   },
   {
     "id": "mercedes-300-sl-1955",
@@ -54,8 +60,8 @@
     "copiloto": "Tomás Ferrer",
     "destacado": true,
     "descripcion": "Primer coche de serie con inyección directa de gasolina. Sus puertas de apertura vertical lo convirtieron en un icono.",
-    "imagen": "img/vehiculos/mercedes-300-sl-1955.svg",
-    "imagenAlt": "Ilustración lateral del Mercedes-Benz 300 SL «Alas de Gaviota» de 1955, coupé de color plata, con el dorsal 11",
+    "imagen": "img/vehiculos/fotos/mercedes-300-sl-1955.jpg",
+    "imagenAlt": "Dos Mercedes-Benz 300 SL plateados en un museo; el de delante tiene abiertas las puertas de ala de gaviota",
     "historial": [
       {
         "anio": 1955,
@@ -73,7 +79,13 @@
         "anio": 2024,
         "hito": "Vencedor de categoría en el Rally de los Pirineos Clásico."
       }
-    ]
+    ],
+    "credito": {
+      "autor": "Bahnfrend",
+      "licencia": "CC BY-SA 4.0",
+      "urlLicencia": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Fox_Classic_Car_Collection,_2008_(02).JPG"
+    }
   },
   {
     "id": "porsche-356-a-1958",
@@ -87,13 +99,13 @@
     "cilindradaCc": 1582,
     "pais": "Alemania",
     "velocidadMaxKmh": 160,
-    "color": "Rojo Rubí",
+    "color": "Plata",
     "piloto": "Marta Jiménez",
     "copiloto": "Iván Soto",
     "destacado": false,
     "descripcion": "Ligero y equilibrado, nacido para el mercado estadounidense con parabrisas recortado y capota mínima.",
-    "imagen": "img/vehiculos/porsche-356-a-1958.svg",
-    "imagenAlt": "Ilustración lateral del Porsche 356 A Speedster de 1958, descapotable de color rojo rubí, con el dorsal 21",
+    "imagen": "img/vehiculos/fotos/porsche-356-a-1958.jpg",
+    "imagenAlt": "Porsche 356 A Speedster plateado con la capota negra, visto de frente en una carretera",
     "historial": [
       {
         "anio": 1958,
@@ -107,7 +119,13 @@
         "anio": 2016,
         "hito": "Motor reconstruido según especificación de fábrica."
       }
-    ]
+    ],
+    "credito": {
+      "autor": "Lothar Spurzem",
+      "licencia": "CC BY-SA 2.0 de",
+      "urlLicencia": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Porsche_356_A_Speedster_(2013-09-15_Spu).JPG"
+    }
   },
   {
     "id": "jaguar-e-type-1961",
@@ -126,8 +144,8 @@
     "copiloto": "Elena Prieto",
     "destacado": true,
     "descripcion": "Presentado en Ginebra en 1961; su capó alargado y su aerodinámica lo hicieron leyenda inmediata.",
-    "imagen": "img/vehiculos/jaguar-e-type-1961.svg",
-    "imagenAlt": "Ilustración lateral del Jaguar E-Type Serie 1 3.8 de 1961, gran turismo de color verde carreras, con el dorsal 7",
+    "imagen": "img/vehiculos/fotos/jaguar-e-type-1961.jpg",
+    "imagenAlt": "Jaguar E-Type Serie 1 descapotable verde oscuro con llantas de radios, expuesto en una sala",
     "historial": [
       {
         "anio": 1961,
@@ -145,7 +163,13 @@
         "anio": 2023,
         "hito": "Concours de Elegancia de Sevilla: segundo clasificado."
       }
-    ]
+    ],
+    "credito": {
+      "autor": "DeFacto",
+      "licencia": "CC BY-SA 4.0",
+      "urlLicencia": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Jaguar_E-Type_Series_1_3.8_Litre_1961.jpg"
+    }
   },
   {
     "id": "austin-healey-3000-1962",
@@ -159,13 +183,13 @@
     "cilindradaCc": 2912,
     "pais": "Reino Unido",
     "velocidadMaxKmh": 182,
-    "color": "Azul Healey",
+    "color": "Crema",
     "piloto": "Pablo Medina",
     "copiloto": "Sara Medina",
     "destacado": false,
     "descripcion": "Un «big Healey» de rally: robusto, sonoro y muy competitivo en las pruebas de regularidad.",
-    "imagen": "img/vehiculos/austin-healey-3000-1962.svg",
-    "imagenAlt": "Ilustración lateral del Austin-Healey 3000 Mk II de 1962, descapotable de color azul healey, con el dorsal 14",
+    "imagen": "img/vehiculos/fotos/austin-healey-3000-1962.jpg",
+    "imagenAlt": "Austin-Healey 3000 Mk II descapotable de color crema con parrilla cromada en una exposición al aire libre",
     "historial": [
       {
         "anio": 1962,
@@ -179,7 +203,13 @@
         "anio": 2011,
         "hito": "Nueva capota y tapicería de cuero Connolly."
       }
-    ]
+    ],
+    "credito": {
+      "autor": "SG2012",
+      "licencia": "CC BY 2.0",
+      "urlLicencia": "https://creativecommons.org/licenses/by/2.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Austin_Healey_3000_Mk_II_(1963)_-_15033636981.jpg"
+    }
   },
   {
     "id": "triumph-tr4-1963",
@@ -193,13 +223,13 @@
     "cilindradaCc": 2138,
     "pais": "Reino Unido",
     "velocidadMaxKmh": 175,
-    "color": "Blanco Marfil",
+    "color": "Rojo",
     "piloto": "Rosa Delgado",
     "copiloto": "Mario Delgado",
     "destacado": false,
     "descripcion": "Diseño de Michelotti con ventanillas de manivela, algo novedoso en los deportivos británicos de su época.",
-    "imagen": "img/vehiculos/triumph-tr4-1963.svg",
-    "imagenAlt": "Ilustración lateral del Triumph TR4 de 1963, descapotable de color blanco marfil, con el dorsal 18",
+    "imagen": "img/vehiculos/fotos/triumph-tr4-1963.jpg",
+    "imagenAlt": "Triumph TR4 rojo con la capota negra y la parrilla cromada, aparcado en la calle",
     "historial": [
       {
         "anio": 1963,
@@ -213,7 +243,13 @@
         "anio": 2018,
         "hito": "Restauración de carrocería y pintura original."
       }
-    ]
+    ],
+    "credito": {
+      "autor": "Vauxford",
+      "licencia": "CC BY-SA 4.0",
+      "urlLicencia": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:1962_Triumph_TR4_2.1_Front.jpg"
+    }
   },
   {
     "id": "seat-600-1964",
@@ -227,13 +263,13 @@
     "cilindradaCc": 767,
     "pais": "España",
     "velocidadMaxKmh": 110,
-    "color": "Azul Cielo",
+    "color": "Verde",
     "piloto": "Javier Moreno",
     "copiloto": "Lola Moreno",
     "destacado": true,
     "descripcion": "El coche que motorizó España. Pequeño, fiable y con un enorme valor sentimental.",
-    "imagen": "img/vehiculos/seat-600-1964.svg",
-    "imagenAlt": "Ilustración lateral del SEAT 600 D de 1964, berlina de color azul cielo, con el dorsal 33",
+    "imagen": "img/vehiculos/fotos/seat-600-1964.jpg",
+    "imagenAlt": "SEAT 600 verde expuesto en un salón de coches clásicos",
     "historial": [
       {
         "anio": 1964,
@@ -251,7 +287,13 @@
         "anio": 2025,
         "hito": "Premio del público en la Concentración de Talavera."
       }
-    ]
+    ],
+    "credito": {
+      "autor": "Matti Blume",
+      "licencia": "CC BY-SA 4.0",
+      "urlLicencia": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Seat_600,_Techno-Classica_2018,_Essen_(IMG_9761).jpg"
+    }
   },
   {
     "id": "alfa-romeo-giulia-sprint-gt-1965",
@@ -265,13 +307,13 @@
     "cilindradaCc": 1570,
     "pais": "Italia",
     "velocidadMaxKmh": 180,
-    "color": "Rojo Alfa",
+    "color": "Verde oscuro",
     "piloto": "Giulia Conti",
     "copiloto": "Raúl Ortega",
     "destacado": false,
     "descripcion": "Coupé de Bertone con el famoso «scalino» en el capó y un motor de doble árbol que invita a estirar las marchas.",
-    "imagen": "img/vehiculos/alfa-romeo-giulia-sprint-gt-1965.svg",
-    "imagenAlt": "Ilustración lateral del Alfa Romeo Giulia Sprint GT de 1965, coupé de color rojo alfa, con el dorsal 9",
+    "imagen": "img/vehiculos/fotos/alfa-romeo-giulia-sprint-gt-1965.jpg",
+    "imagenAlt": "Alfa Romeo Giulia Sprint GT verde oscuro de 1965, visto de frente y de lado, aparcado junto a un paso a nivel",
     "historial": [
       {
         "anio": 1965,
@@ -285,7 +327,13 @@
         "anio": 2010,
         "hito": "Restauración mecánica completa."
       }
-    ]
+    ],
+    "credito": {
+      "autor": "Rutger van der Maar",
+      "licencia": "CC BY 2.0",
+      "urlLicencia": "https://creativecommons.org/licenses/by/2.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:1965_Alfa_Romeo_Giulia_Sprint_GT_1600_NL_01.jpg"
+    }
   },
   {
     "id": "ford-mustang-1966",
@@ -299,13 +347,13 @@
     "cilindradaCc": 4728,
     "pais": "Estados Unidos",
     "velocidadMaxKmh": 190,
-    "color": "Burdeos",
+    "color": "Plata",
     "piloto": "Daniel Vega",
     "copiloto": "Nuria Vega",
     "destacado": false,
     "descripcion": "El «pony car» original en versión fastback, con un V8 de sonido inconfundible.",
-    "imagen": "img/vehiculos/ford-mustang-1966.svg",
-    "imagenAlt": "Ilustración lateral del Ford Mustang Fastback de 1966, coupé de color burdeos, con el dorsal 27",
+    "imagen": "img/vehiculos/fotos/ford-mustang-1966.jpg",
+    "imagenAlt": "Ford Mustang Fastback plateado de 1966, visto de frente en una concentración sobre el césped",
     "historial": [
       {
         "anio": 1966,
@@ -319,7 +367,13 @@
         "anio": 2020,
         "hito": "Recibe frenos de disco delanteros homologados."
       }
-    ]
+    ],
+    "credito": {
+      "autor": "MrWalkr",
+      "licencia": "CC BY-SA 4.0",
+      "urlLicencia": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:1966_Ford_Mustang_Fastback_LC24.jpg"
+    }
   },
   {
     "id": "citroen-ds-21-1967",
@@ -333,13 +387,13 @@
     "cilindradaCc": 2175,
     "pais": "Francia",
     "velocidadMaxKmh": 175,
-    "color": "Negro Ébano",
+    "color": "Blanco con techo granate",
     "piloto": "Hélène Duval",
     "copiloto": "Jorge Martín",
     "destacado": true,
     "descripcion": "La «Tiburón» con suspensión hidroneumática: un salón rodante adelantado a su tiempo.",
-    "imagen": "img/vehiculos/citroen-ds-21-1967.svg",
-    "imagenAlt": "Ilustración lateral del Citroën DS 21 Pallas de 1967, berlina de color negro ébano, con el dorsal 5",
+    "imagen": "img/vehiculos/fotos/citroen-ds-21-1967.jpg",
+    "imagenAlt": "Citroën DS blanco con el techo granate, visto de lado sobre el césped de un pueblo",
     "historial": [
       {
         "anio": 1967,
@@ -353,7 +407,13 @@
         "anio": 2017,
         "hito": "Sistema hidráulico renovado por completo."
       }
-    ]
+    ],
+    "credito": {
+      "autor": "Klugschnacker",
+      "licencia": "CC BY-SA 3.0",
+      "urlLicencia": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:Bornholm_Rundt_2012_(2012-07-08),_by_Klugschnacker_modified.jpg"
+    }
   },
   {
     "id": "lancia-fulvia-coupe-1969",
@@ -367,13 +427,13 @@
     "cilindradaCc": 1298,
     "pais": "Italia",
     "velocidadMaxKmh": 175,
-    "color": "Gris Cromo",
+    "color": "Azul con franja tricolor",
     "piloto": "Carlos Ibáñez",
     "copiloto": "Ana Ibáñez",
     "destacado": false,
     "descripcion": "Campeón del mundo de rallies en 1972; tracción delantera y un V4 tan compacto como singular.",
-    "imagen": "img/vehiculos/lancia-fulvia-coupe-1969.svg",
-    "imagenAlt": "Ilustración lateral del Lancia Fulvia Coupé Rallye 1.3 S de 1969, coupé de color gris cromo, con el dorsal 41",
+    "imagen": "img/vehiculos/fotos/lancia-fulvia-coupe-1969.jpg",
+    "imagenAlt": "Lancia Fulvia Coupé Rallye 1.3 S azul con una franja con la bandera italiana en el capó, sobre el césped",
     "historial": [
       {
         "anio": 1969,
@@ -387,7 +447,13 @@
         "anio": 2015,
         "hito": "Homologado con pasaporte técnico FIA."
       }
-    ]
+    ],
+    "credito": {
+      "autor": "Calreyn88",
+      "licencia": "CC BY 4.0",
+      "urlLicencia": "https://creativecommons.org/licenses/by/4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:1969_Lancia_Fulvia_1.3_S_Rallye.jpg"
+    }
   },
   {
     "id": "alpine-a110-1971",
@@ -406,8 +472,8 @@
     "copiloto": "Beatriz Gil",
     "destacado": true,
     "descripcion": "La «Berlinette» de fibra de vidrio y motor trasero que ganó el primer Mundial de Rallies.",
-    "imagen": "img/vehiculos/alpine-a110-1971.svg",
-    "imagenAlt": "Ilustración lateral del Alpine A110 1600 S de 1971, gran turismo de color azul alpine, con el dorsal 2",
+    "imagen": "img/vehiculos/fotos/alpine-a110-1971.jpg",
+    "imagenAlt": "Alpine A110 1600 S azul con franja blanca y faros auxiliares, visto de frente sobre el césped",
     "historial": [
       {
         "anio": 1971,
@@ -425,7 +491,13 @@
         "anio": 2024,
         "hito": "Mejor tiempo en regularidad en el Rally Sierra de Madrid."
       }
-    ]
+    ],
+    "credito": {
+      "autor": "MrWalkr",
+      "licencia": "CC BY-SA 4.0",
+      "urlLicencia": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:1971_Alpine_A110_1600_S_LC23.jpg"
+    }
   },
   {
     "id": "porsche-911-2-4-s-1973",
@@ -439,13 +511,13 @@
     "cilindradaCc": 2341,
     "pais": "Alemania",
     "velocidadMaxKmh": 230,
-    "color": "Naranja Sangre",
+    "color": "Azul metalizado",
     "piloto": "Irene Castro",
     "copiloto": "Hugo Castro",
     "destacado": false,
     "descripcion": "Un 911 de primera generación con el capó trasero de aluminio y la mítica tapa de aceite en la aleta.",
-    "imagen": "img/vehiculos/porsche-911-2-4-s-1973.svg",
-    "imagenAlt": "Ilustración lateral del Porsche 911 2.4 S de 1973, gran turismo de color naranja sangre, con el dorsal 19",
+    "imagen": "img/vehiculos/fotos/porsche-911-2-4-s-1973.jpg",
+    "imagenAlt": "Porsche 911 2.4 S Coupé azul metalizado de 1973 expuesto en el salón Rétromobile",
     "historial": [
       {
         "anio": 1973,
@@ -459,7 +531,13 @@
         "anio": 2021,
         "hito": "Revisión completa de motor y caja."
       }
-    ]
+    ],
+    "credito": {
+      "autor": "Thesupermat",
+      "licencia": "CC BY-SA 4.0",
+      "urlLicencia": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2015_-_Porsche_911_2.4_S_Coup%C3%A9_-_1973_-_001.jpg"
+    }
   },
   {
     "id": "bmw-2002-turbo-1974",
@@ -473,13 +551,13 @@
     "cilindradaCc": 1990,
     "pais": "Alemania",
     "velocidadMaxKmh": 211,
-    "color": "Blanco Chamonix",
+    "color": "Plata con franjas Motorsport",
     "piloto": "Fernando Ruiz",
     "copiloto": "Carmen Ruiz",
     "destacado": false,
     "descripcion": "Primer turbo de producción europeo; sus pasos de rueda ensanchados y los colores de competición no pasan desapercibidos.",
-    "imagen": "img/vehiculos/bmw-2002-turbo-1974.svg",
-    "imagenAlt": "Ilustración lateral del BMW 2002 Turbo de 1974, berlina de color blanco chamonix, con el dorsal 23",
+    "imagen": "img/vehiculos/fotos/bmw-2002-turbo-1974.jpg",
+    "imagenAlt": "BMW 2002 Turbo plateado con franjas de competición azules y rojas, visto de frente sobre el césped",
     "historial": [
       {
         "anio": 1974,
@@ -493,7 +571,13 @@
         "anio": 2019,
         "hito": "Turbocompresor KKK original reconstruido."
       }
-    ]
+    ],
+    "credito": {
+      "autor": "Herranderssvensson",
+      "licencia": "CC BY-SA 3.0",
+      "urlLicencia": "https://creativecommons.org/licenses/by-sa/3.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:1974_BMW_2002_turbo.jpg"
+    }
   },
   {
     "id": "volkswagen-escarabajo-1956",
@@ -507,13 +591,13 @@
     "cilindradaCc": 1192,
     "pais": "Alemania",
     "velocidadMaxKmh": 110,
-    "color": "Verde Agave",
+    "color": "Gris claro",
     "piloto": "Teresa López",
     "copiloto": "Luis López",
     "destacado": false,
     "descripcion": "Versión de luneta ovalada, muy buscada por los coleccionistas por su sencillez mecánica.",
-    "imagen": "img/vehiculos/volkswagen-escarabajo-1956.svg",
-    "imagenAlt": "Ilustración lateral del Volkswagen Escarabajo «Oval» de 1956, berlina de color verde agave, con el dorsal 30",
+    "imagen": "img/vehiculos/fotos/volkswagen-escarabajo-1956.jpg",
+    "imagenAlt": "Volkswagen Escarabajo gris claro de luneta ovalada, de 1957, junto a un viñedo en otoño",
     "historial": [
       {
         "anio": 1956,
@@ -527,7 +611,13 @@
         "anio": 2013,
         "hito": "Restauración «concours» premiada."
       }
-    ]
+    ],
+    "credito": {
+      "autor": "Palauenc05",
+      "licencia": "CC BY-SA 4.0",
+      "urlLicencia": "https://creativecommons.org/licenses/by-sa/4.0",
+      "fuente": "https://commons.wikimedia.org/wiki/File:VW_Oval_1957.jpg"
+    }
   },
   {
     "id": "mg-ta-1937",
@@ -541,13 +631,13 @@
     "cilindradaCc": 1292,
     "pais": "Reino Unido",
     "velocidadMaxKmh": 125,
-    "color": "Burdeos",
+    "color": "Verde",
     "piloto": "Arturo Sanz",
     "copiloto": "Isabel Sanz",
     "destacado": false,
     "descripcion": "Pequeño biplaza de preguerra con guardabarros separados y estribos: pura esencia del automovilismo británico.",
-    "imagen": "img/vehiculos/mg-ta-1937.svg",
-    "imagenAlt": "Ilustración lateral del MG TA Midget de 1937, biplaza de preguerra de color burdeos, con el dorsal 1",
+    "imagen": "img/vehiculos/fotos/mg-ta-1937.jpg",
+    "imagenAlt": "Deportivo MG de la serie T verde, de antes de la guerra, con la capota plegada, guardabarros separados y ruedas de radios",
     "historial": [
       {
         "anio": 1937,
@@ -561,6 +651,12 @@
         "anio": 2009,
         "hito": "Restaurado en Madrid."
       }
-    ]
+    ],
+    "credito": {
+      "autor": "Rudolf Stricker",
+      "licencia": "CC BY-SA 3.0",
+      "urlLicencia": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "fuente": "https://commons.wikimedia.org/wiki/File:MG_TA_side_20020707.jpg"
+    }
   }
 ]

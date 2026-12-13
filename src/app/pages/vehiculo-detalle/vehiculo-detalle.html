@@ -17,7 +17,13 @@
         </header>
 
         <figure class="ficha__figura">
-          <img class="ficha__imagen" [src]="v.imagen" [alt]="v.imagenAlt" width="400" height="200" />
+          <img class="ficha__imagen" [src]="v.imagen" [alt]="v.imagenAlt" width="900" height="600" />
+          <figcaption class="ficha__credito">
+            Imagen de referencia del modelo. Foto:
+            <a class="ficha__enlace-credito" [href]="v.credito.fuente" target="_blank" rel="noopener">{{ v.credito.autor }}<span class="solo-lectores"> (Wikimedia Commons, se abre en una pestaña nueva)</span></a>
+            ·
+            <a class="ficha__enlace-credito" [href]="v.credito.urlLicencia" target="_blank" rel="noopener license">{{ v.credito.licencia }}</a>
+          </figcaption>
         </figure>
 
         <div class="ficha__cuerpo">

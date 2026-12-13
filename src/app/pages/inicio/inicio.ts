@@ -17,6 +17,10 @@ export class Inicio {
   private readonly programaService = inject(ProgramaService);
 
   protected readonly destacados = this.vehiculosService.destacados;
+  /** Coche que protagoniza el banner principal. */
+  protected readonly cochePortada = computed(() =>
+    this.vehiculosService.vehiculos().find((v) => v.id === 'jaguar-e-type-1961'),
+  );
   protected readonly totalVehiculos = computed(() => this.vehiculosService.vehiculos().length);
   protected readonly programa = this.programaService.programa;
 

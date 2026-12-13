@@ -24,7 +24,8 @@
 
   &__imagen {
     width: 100%;
-    aspect-ratio: 2 / 1;
+    aspect-ratio: 3 / 2;
+    background: $color-cromo-claro;
     object-fit: cover;
     border-bottom: $borde-fino;
   }
@@ -76,6 +77,12 @@
     font-size: $texto-xs;
     font-weight: $peso-normal;
     text-transform: uppercase;
+    color: $color-texto-suave;
+  }
+
+  &__credito {
+    margin: 0;
+    font-size: $texto-xs;
     color: $color-texto-suave;
   }
 

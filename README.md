@@ -49,7 +49,7 @@ src/
     └── pages/                 ← una carpeta por página
 public/
 ├── data/                      ← mock JSON
-└── img/vehiculos/             ← ilustraciones SVG de los coches
+└── img/vehiculos/fotos/       ← fotografías reales (Wikimedia Commons)
 ```
 
 ## Responsive (Mobile-First)
@@ -76,12 +76,36 @@ npm run build      # genera dist/classic-motor/browser
 
 Cada push a `main` lanza `.github/workflows/deploy.yml`. El workflow compila la app con `--base-href /classic-motor-rally/`, copia `index.html` a `404.html` para que las rutas de Angular se puedan abrir directamente y publica el resultado en GitHub Pages.
 
+## Créditos de las fotografías
+
+Las fotos de los vehículos proceden de **Wikimedia Commons** y se usan según sus licencias Creative Commons. Son imágenes de referencia de cada modelo, no de los coches inscritos, y el crédito aparece también en las tarjetas y en cada ficha técnica. Se han redimensionado a 900 px de ancho y no se han modificado de ninguna otra forma.
+
+| Vehículo | Autor (enlace al original) | Licencia |
+|----------|---------------------------|----------|
+| Bentley 4½ Litre | [DeFacto](https://commons.wikimedia.org/wiki/File:Bentley_4%C2%BD_Litre_1929.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| Mercedes-Benz 300 SL «Alas de Gaviota» | [Bahnfrend](https://commons.wikimedia.org/wiki/File:Fox_Classic_Car_Collection,_2008_(02).JPG) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| Porsche 356 A Speedster | [Lothar Spurzem](https://commons.wikimedia.org/wiki/File:Porsche_356_A_Speedster_(2013-09-15_Spu).JPG) | [CC BY-SA 2.0 de](https://creativecommons.org/licenses/by-sa/2.0/de/deed.en) |
+| Jaguar E-Type Serie 1 3.8 | [DeFacto](https://commons.wikimedia.org/wiki/File:Jaguar_E-Type_Series_1_3.8_Litre_1961.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| Austin-Healey 3000 Mk II | [SG2012](https://commons.wikimedia.org/wiki/File:Austin_Healey_3000_Mk_II_(1963)_-_15033636981.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| Triumph TR4 | [Vauxford](https://commons.wikimedia.org/wiki/File:1962_Triumph_TR4_2.1_Front.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| SEAT 600 D | [Matti Blume](https://commons.wikimedia.org/wiki/File:Seat_600,_Techno-Classica_2018,_Essen_(IMG_9761).jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| Alfa Romeo Giulia Sprint GT | [Rutger van der Maar](https://commons.wikimedia.org/wiki/File:1965_Alfa_Romeo_Giulia_Sprint_GT_1600_NL_01.jpg) | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) |
+| Ford Mustang Fastback | [MrWalkr](https://commons.wikimedia.org/wiki/File:1966_Ford_Mustang_Fastback_LC24.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| Citroën DS 21 Pallas | [Klugschnacker](https://commons.wikimedia.org/wiki/File:Bornholm_Rundt_2012_(2012-07-08),_by_Klugschnacker_modified.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| Lancia Fulvia Coupé Rallye 1.3 S | [Calreyn88](https://commons.wikimedia.org/wiki/File:1969_Lancia_Fulvia_1.3_S_Rallye.jpg) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+| Alpine A110 1600 S | [MrWalkr](https://commons.wikimedia.org/wiki/File:1971_Alpine_A110_1600_S_LC23.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| Porsche 911 2.4 S | [Thesupermat](https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2015_-_Porsche_911_2.4_S_Coup%C3%A9_-_1973_-_001.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| BMW 2002 Turbo | [Herranderssvensson](https://commons.wikimedia.org/wiki/File:1974_BMW_2002_turbo.jpg) | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) |
+| Volkswagen Escarabajo «Oval» | [Palauenc05](https://commons.wikimedia.org/wiki/File:VW_Oval_1957.jpg) | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
+| MG TA Midget | [Rudolf Stricker](https://commons.wikimedia.org/wiki/File:MG_TA_side_20020707.jpg) | [CC BY-SA 3.0](http://creativecommons.org/licenses/by-sa/3.0/) |
+
 ## Declaración de uso de herramientas de apoyo e Inteligencia Artificial
 
 **Herramientas consultadas**
 
 - **Claude Code (modelo Claude Opus 5.5, de Anthropic)**, asistente de programación con IA usado desde la terminal.
 - Documentación oficial de Angular (angular.dev), MDN Web Docs y las pautas WCAG 2.2 del W3C.
+- Wikimedia Commons (fotografías de los vehículos, con licencias Creative Commons).
 - Google Fonts (Playfair Display, Source Sans 3 e IBM Plex Mono) y OpenStreetMap (mapa embebido).
 
 **Áreas del código en las que ayudó la IA**
@@ -89,7 +113,8 @@ Cada push a `main` lanza `.github/workflows/deploy.yml`. El workflow compila la 
 - Creación inicial del proyecto con Angular CLI y organización de carpetas.
 - Propuesta de la paleta y de los tokens de `_variables.scss`, de los mixins de breakpoints y de los estilos BEM de los componentes.
 - Componentes de las páginas: filtrado del catálogo con `signal`/`computed`, formulario con validadores propios (DNI/NIE, edad mínima, antigüedad del vehículo), mapa SVG del itinerario y guía de estilo que lee los tokens en vivo.
-- Datos de ejemplo de los JSON (vehículos y programa ficticios) e ilustraciones SVG de los coches.
+- Datos de ejemplo de los JSON (participantes, historiales y programa ficticios).
+- Búsqueda de fotografías con licencia libre en Wikimedia Commons (a través de su API), comprobación visual de que cada foto corresponde al modelo, redacción de los textos `alt` y de los créditos.
 - Workflow de despliegue en GitHub Pages y este README.
 
 **Validaciones realizadas**

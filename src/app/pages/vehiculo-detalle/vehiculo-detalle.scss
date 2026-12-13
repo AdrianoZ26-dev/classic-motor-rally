@@ -46,7 +46,20 @@
 
   &__imagen {
     width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
     border-radius: $radio-md;
+  }
+
+  &__credito {
+    padding-top: $espacio-2;
+    font-size: $texto-xs;
+    text-align: center;
+    color: $color-tinta;
+  }
+
+  &__enlace-credito {
+    color: $color-tinta;
   }
 
   &__cuerpo {

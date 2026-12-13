@@ -4,6 +4,14 @@ export interface HitoHistorial {
   hito: string;
 }
 
+/** Autoría y licencia de la fotografía (Wikimedia Commons). */
+export interface CreditoFoto {
+  autor: string;
+  licencia: string;
+  urlLicencia: string;
+  fuente: string;
+}
+
 export type Categoria = 'Preguerra' | 'Roadster' | 'Coupé' | 'Berlina' | 'Gran Turismo';
 
 /** Ficha de un vehículo participante (viene de public/data/vehiculos.json). */
@@ -27,4 +35,5 @@ export interface Vehiculo {
   imagen: string;
   imagenAlt: string;
   historial: HitoHistorial[];
+  credito: CreditoFoto;
 }

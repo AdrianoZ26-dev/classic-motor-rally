@@ -16,14 +16,13 @@
       </div>
     </div>
     <figure class="portada__figura">
-      <img
-        class="portada__imagen"
-        src="img/vehiculos/jaguar-e-type-1961.svg"
-        alt="Ilustración lateral de un Jaguar E-Type verde carreras de 1961 con el dorsal 7"
-        width="400"
-        height="200"
-      />
-      <figcaption class="portada__pie-imagen">Jaguar E-Type Serie 1 · 1961 · Dorsal 7</figcaption>
+      @if (cochePortada(); as c) {
+        <img class="portada__imagen" [src]="c.imagen" [alt]="c.imagenAlt" width="900" height="600" />
+        <figcaption class="portada__pie-imagen">
+          {{ c.marca }} {{ c.modelo }} · {{ c.anio }} · Dorsal {{ c.dorsal }}
+          <span class="portada__credito">Foto: {{ c.credito.autor }} · {{ c.credito.licencia }}</span>
+        </figcaption>
+      }
     </figure>
   </div>
 </section>
