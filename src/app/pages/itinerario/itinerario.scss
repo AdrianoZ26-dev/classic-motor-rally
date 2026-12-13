@@ -1,0 +1,228 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+// Bloque "programa": dos columnas en escritorio
+.programa {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $espacio-7;
+  margin-top: $espacio-6;
+
+  &__columna {
+    min-width: 0;
+  }
+
+  @include desde(escritorio) {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+// Bloque "selector" (botones de filtro tipo píldora)
+.selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: $espacio-2;
+  margin-bottom: $espacio-5;
+
+  &__opcion {
+    min-height: 40px;
+    padding: $espacio-1 $espacio-4;
+    font: inherit;
+    font-size: $texto-sm;
+    color: $color-verde-carreras;
+    background: $color-papel;
+    border: 1px solid $color-verde-carreras;
+    border-radius: $radio-redondo;
+    cursor: pointer;
+
+    &:hover { background: #e3eee7; }
+
+    &--activa {
+      color: $color-blanco;
+      background: $color-verde-carreras;
+    }
+  }
+}
+
+.selector__opcion--activa:hover {
+  background: $color-verde-oscuro;
+}
+
+// Bloque "cronograma" (línea temporal vertical)
+.cronograma {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  &__item {
+    display: grid;
+    grid-template-columns: 64px 1fr;
+    gap: $espacio-3;
+    padding-bottom: $espacio-4;
+
+    &--rally .cronograma__hora { background: $color-burdeos; }
+    &--social .cronograma__hora { background: $color-cuero; }
+    &--logistica .cronograma__hora { background: $color-cromo-oscuro; }
+  }
+
+  &__hora {
+    align-self: start;
+    padding: $espacio-1;
+    font-family: $fuente-tecnica;
+    font-weight: $peso-medio;
+    text-align: center;
+    color: $color-blanco;
+    background: $color-verde-carreras;
+    border-radius: $radio-sm;
+  }
+
+  &__contenido {
+    padding: $espacio-3 $espacio-4;
+    background: $color-superficie;
+    border: $borde-fino;
+    border-radius: $radio-md;
+  }
+
+  &__titulo {
+    margin-bottom: $espacio-1;
+    font-size: $texto-md;
+  }
+
+  &__texto {
+    margin-bottom: $espacio-2;
+  }
+
+  &__lugar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: $espacio-2;
+    margin: 0;
+    font-size: $texto-sm;
+    color: $color-texto-suave;
+  }
+
+  @include desde(tablet) {
+    &__item { grid-template-columns: 80px 1fr; }
+  }
+}
+
+// Bloque "mapa-ruta" (SVG esquemático)
+.mapa-ruta {
+  margin: 0 0 $espacio-5;
+  padding: $espacio-3;
+  background: $color-papel;
+  border: 6px double $color-cuero;
+  border-radius: $radio-md;
+
+  &__svg {
+    width: 100%;
+    background: #e7efe9;
+  }
+
+  &__sierra {
+    fill: #b9cdbf;
+
+    &--cercana { fill: #93b19d; }
+  }
+
+  &__tramo {
+    stroke: $color-verde-carreras;
+    stroke-width: 4;
+    stroke-dasharray: 10 7;
+
+    &--regularidad {
+      stroke: $color-burdeos;
+      stroke-dasharray: none;
+      stroke-width: 6;
+    }
+  }
+
+  &__punto {
+    font-family: $fuente-tecnica;
+    font-size: 15px;
+    font-weight: $peso-negrita;
+    fill: $color-blanco;
+    stroke: $color-papel;
+    stroke-width: 3;
+
+    &--meta rect { fill: $color-tinta; }
+  }
+
+  &__punto circle {
+    fill: $color-verde-oscuro;
+  }
+
+  &__punto text {
+    stroke: none;
+  }
+
+  &__etiqueta {
+    font-family: $fuente-texto;
+    font-size: 14px;
+    paint-order: stroke;
+    fill: $color-tinta;
+  }
+
+  &__leyenda {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $espacio-4;
+    padding-top: $espacio-2;
+    font-size: $texto-sm;
+  }
+
+  &__clave::before {
+    content: '';
+    display: inline-block;
+    width: 28px;
+    margin-right: $espacio-2;
+    vertical-align: middle;
+    border-top: 3px dashed $color-verde-carreras;
+  }
+
+  &__clave--regularidad::before {
+    border-top: 5px solid $color-burdeos;
+  }
+}
+
+// Bloque "tabla-etapas"
+.tabla-etapas {
+  overflow-x: auto;
+  background: $color-superficie;
+  border: $borde-fino;
+  border-radius: $radio-md;
+
+  &__tabla {
+    width: 100%;
+    min-width: 520px;
+    border-collapse: collapse;
+    font-size: $texto-sm;
+  }
+
+  &__titulo {
+    padding: $espacio-3;
+    font-family: $fuente-titulos;
+    font-size: $texto-md;
+    font-weight: $peso-negrita;
+    text-align: left;
+    color: $color-verde-oscuro;
+  }
+
+  &__celda {
+    padding: $espacio-2 $espacio-3;
+    text-align: left;
+    border-bottom: $borde-fino;
+  }
+
+  &__fila:nth-child(odd) {
+    background: $color-marfil;
+  }
+}
+
+thead .tabla-etapas__celda {
+  font-family: $fuente-tecnica;
+  text-transform: uppercase;
+  color: $color-marfil;
+  background: $color-verde-carreras;
+}

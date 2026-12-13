@@ -1,0 +1,126 @@
+<section class="seccion" aria-labelledby="programa-titulo">
+  <div class="seccion__contenedor">
+    <p class="seccion__antetitulo">
+      @if (programa(); as p) { {{ p.fecha | date: 'fullDate' }} } @else { Programa oficial }
+    </p>
+    <h1 class="seccion__titulo" id="programa-titulo">Itinerario y programa oficial</h1>
+    <p class="seccion__intro">
+      Horario de la jornada y recorrido por etapas. Los horarios de los tramos
+      corresponden al primer participante; el resto sale a intervalos de un minuto.
+    </p>
+
+    <div class="programa">
+      <!-- Cronograma -->
+      <section class="programa__columna" aria-labelledby="cronograma-titulo">
+        <h2 id="cronograma-titulo">Cronograma de la jornada</h2>
+
+        <div class="selector" role="group" aria-label="Filtrar actividades por tipo">
+          @for (t of tipos; track t.valor) {
+            <button
+              type="button"
+              class="selector__opcion"
+              [class.selector__opcion--activa]="tipoSeleccionado() === t.valor"
+              [attr.aria-pressed]="tipoSeleccionado() === t.valor"
+              (click)="tipoSeleccionado.set(t.valor)"
+            >{{ t.texto }}</button>
+          }
+        </div>
+
+        <ol class="cronograma">
+          @for (a of actividades(); track a.hora) {
+            <li class="cronograma__item" [class]="'cronograma__item--' + a.tipo">
+              <time class="cronograma__hora" [attr.datetime]="a.hora">{{ a.hora }}</time>
+              <article class="cronograma__contenido">
+                <h3 class="cronograma__titulo">{{ a.titulo }}</h3>
+                <p class="cronograma__texto">{{ a.descripcion }}</p>
+                <p class="cronograma__lugar">
+                  <span class="insignia insignia--cuero">{{ nombresTipo[a.tipo] }}</span>
+                  {{ a.lugar }}
+                </p>
+              </article>
+            </li>
+          }
+        </ol>
+      </section>
+
+      <!-- Mapa de etapas -->
+      <section class="programa__columna" aria-labelledby="ruta-titulo">
+        <h2 id="ruta-titulo">Mapa de la ruta</h2>
+
+        <figure class="mapa-ruta">
+          <svg
+            class="mapa-ruta__svg"
+            viewBox="0 0 600 300"
+            role="img"
+            aria-labelledby="mapa-titulo mapa-desc"
+          >
+            <title id="mapa-titulo">Mapa esquemático de las etapas del rally</title>
+            <desc id="mapa-desc">
+              Recorrido desde El Escorial, pasando por los puertos de Navacerrada, Cotos,
+              Rascafría y el puerto de Canencia hasta la meta en Manzanares el Real.
+              Los tramos de regularidad aparecen en línea continua burdeos y los enlaces en línea discontinua verde.
+            </desc>
+            <!-- Relieve de la sierra -->
+            <path class="mapa-ruta__sierra" d="M0 300 L0 210 L90 140 L150 170 L230 70 L300 120 L380 40 L460 100 L530 60 L600 130 L600 300 Z" />
+            <path class="mapa-ruta__sierra mapa-ruta__sierra--cercana" d="M0 300 L0 260 L120 220 L220 250 L320 200 L440 240 L600 210 L600 300 Z" />
+
+            @for (s of segmentos(); track s.numero) {
+              <line
+                [class]="s.regularidad ? 'mapa-ruta__tramo mapa-ruta__tramo--regularidad' : 'mapa-ruta__tramo'"
+                [attr.x1]="s.x1" [attr.y1]="s.y1" [attr.x2]="s.x2" [attr.y2]="s.y2"
+              />
+            }
+            @for (e of etapas(); track e.numero) {
+              <g class="mapa-ruta__punto">
+                <circle [attr.cx]="e.x" [attr.cy]="e.y" r="14" />
+                <text [attr.x]="e.x" [attr.y]="e.y + 5" text-anchor="middle">{{ e.numero }}</text>
+                <text class="mapa-ruta__etiqueta" [attr.x]="e.x" [attr.y]="e.y - 22" text-anchor="middle">{{ e.lugarSalida }}</text>
+              </g>
+            }
+            @if (programa(); as p) {
+              <g class="mapa-ruta__punto mapa-ruta__punto--meta">
+                <rect [attr.x]="p.meta.x - 14" [attr.y]="p.meta.y - 14" width="28" height="28" />
+                <text [attr.x]="p.meta.x" [attr.y]="p.meta.y + 5" text-anchor="middle">M</text>
+                <text class="mapa-ruta__etiqueta" [attr.x]="p.meta.x - 20" [attr.y]="p.meta.y + 34" text-anchor="middle">{{ p.meta.nombre }}</text>
+              </g>
+            }
+          </svg>
+          <figcaption class="mapa-ruta__leyenda">
+            <span class="mapa-ruta__clave mapa-ruta__clave--regularidad">Tramo de regularidad</span>
+            <span class="mapa-ruta__clave">Enlace</span>
+          </figcaption>
+        </figure>
+
+        <div class="tabla-etapas" tabindex="0" role="region" aria-labelledby="tabla-etapas-titulo">
+          <table class="tabla-etapas__tabla">
+            <caption class="tabla-etapas__titulo" id="tabla-etapas-titulo">
+              Etapas · {{ kmTotales() | number: '1.0-1' }} km en total
+            </caption>
+            <thead>
+              <tr>
+                <th class="tabla-etapas__celda" scope="col">N.º</th>
+                <th class="tabla-etapas__celda" scope="col">Etapa</th>
+                <th class="tabla-etapas__celda" scope="col">Tipo</th>
+                <th class="tabla-etapas__celda" scope="col">Km</th>
+                <th class="tabla-etapas__celda" scope="col">Media</th>
+                <th class="tabla-etapas__celda" scope="col">Salida</th>
+              </tr>
+            </thead>
+            <tbody>
+              @for (e of etapas(); track e.numero) {
+                <tr class="tabla-etapas__fila">
+                  <td class="tabla-etapas__celda">{{ e.numero }}</td>
+                  <th class="tabla-etapas__celda" scope="row">{{ e.nombre }}</th>
+                  <td class="tabla-etapas__celda">{{ e.tipo }}</td>
+                  <td class="tabla-etapas__celda">{{ e.distanciaKm | number: '1.1-1' }}</td>
+                  <td class="tabla-etapas__celda">{{ e.mediaKmh ? e.mediaKmh + ' km/h' : 'Libre' }}</td>
+                  <td class="tabla-etapas__celda">{{ e.salida }}</td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </div>
+  </div>
+</section>
