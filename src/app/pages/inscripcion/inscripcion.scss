@@ -1,0 +1,67 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.inscripcion {
+  max-width: 960px;
+
+  &__confirmacion {
+    margin-top: $espacio-6;
+  }
+}
+
+// Bloque "formulario"
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: $espacio-6;
+  margin-top: $espacio-6;
+
+  &__grupo {
+    margin: 0;
+    padding: $espacio-5 $espacio-4;
+    background: $color-superficie;
+    border: $borde-fino;
+    border-top: 4px solid $color-verde-carreras;
+    border-radius: $radio-md;
+  }
+
+  &__leyenda {
+    padding: 0 $espacio-2;
+    font-family: $fuente-titulos;
+    font-size: $texto-lg;
+    font-weight: $peso-negrita;
+    color: $color-verde-oscuro;
+  }
+
+  &__rejilla {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $espacio-4;
+  }
+
+  &__texto {
+    resize: vertical;
+  }
+
+  &__error-casilla {
+    flex-basis: 100%;
+  }
+
+  &__acciones {
+    display: flex;
+    flex-direction: column;
+    gap: $espacio-3;
+  }
+
+  @include desde(tablet) {
+    &__grupo { padding: $espacio-6; }
+
+    &__rejilla { grid-template-columns: repeat(2, 1fr); }
+
+    &__acciones { flex-direction: row; }
+  }
+
+  @include desde(escritorio) {
+    &__rejilla { grid-template-columns: repeat(3, 1fr); }
+  }
+}

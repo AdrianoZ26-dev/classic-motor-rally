@@ -1,0 +1,182 @@
+<section class="seccion" aria-labelledby="inscripcion-titulo">
+  <div class="seccion__contenedor inscripcion">
+    <p class="seccion__antetitulo">Plazas limitadas a 40 equipos</p>
+    <h1 class="seccion__titulo" id="inscripcion-titulo">Inscripción de participantes</h1>
+    <p class="seccion__intro">
+      Completa los datos del piloto y del vehículo. Los campos marcados con
+      <span aria-hidden="true">*</span><span class="solo-lectores">asterisco</span> son obligatorios.
+    </p>
+
+    @if (resumen(); as r) {
+      <div class="alerta alerta--exito inscripcion__confirmacion" role="status">
+        <h2 class="alerta__titulo">¡Inscripción recibida!</h2>
+        <p>
+          Gracias, <strong>{{ r.nombre }}</strong>. Hemos registrado el <strong>{{ r.vehiculo }}</strong>.
+          Enviaremos la confirmación y el libro de ruta a {{ r.email }}.
+        </p>
+        <button class="boton" type="button" (click)="nuevaInscripcion()">Inscribir otro vehículo</button>
+      </div>
+    } @else {
+      <form class="formulario" [formGroup]="formulario" (ngSubmit)="enviar()" novalidate>
+        @if (intentoEnvio() && formulario.invalid) {
+          <div class="alerta alerta--error formulario__resumen" role="alert">
+            <p class="alerta__titulo">Revisa el formulario</p>
+            <p>Hay campos con errores. Se ha llevado el foco al primero de ellos.</p>
+          </div>
+        }
+
+        <fieldset class="formulario__grupo" formGroupName="participante">
+          <legend class="formulario__leyenda">1. Datos del piloto</legend>
+          <div class="formulario__rejilla">
+        @let e_nombre = error('participante.nombre');
+        <div class="campo" [class.campo--invalido]="e_nombre">
+          <label class="campo__etiqueta" for="participante-nombre">Nombre *</label>
+          <input class="campo__control" id="participante-nombre" type="text" formControlName="nombre" autocomplete="given-name" [attr.aria-invalid]="!!e_nombre" [attr.aria-describedby]="e_nombre ? 'participante-nombre-error' : null" />
+          @if (e_nombre) {
+            <p class="campo__error" id="participante-nombre-error">{{ e_nombre }}</p>
+          }
+        </div>
+        @let e_apellidos = error('participante.apellidos');
+        <div class="campo" [class.campo--invalido]="e_apellidos">
+          <label class="campo__etiqueta" for="participante-apellidos">Apellidos *</label>
+          <input class="campo__control" id="participante-apellidos" type="text" formControlName="apellidos" autocomplete="family-name" [attr.aria-invalid]="!!e_apellidos" [attr.aria-describedby]="e_apellidos ? 'participante-apellidos-error' : null" />
+          @if (e_apellidos) {
+            <p class="campo__error" id="participante-apellidos-error">{{ e_apellidos }}</p>
+          }
+        </div>
+        @let e_dni = error('participante.dni');
+        <div class="campo" [class.campo--invalido]="e_dni">
+          <label class="campo__etiqueta" for="participante-dni">DNI / NIE *</label>
+          <input class="campo__control" id="participante-dni" type="text" formControlName="dni" autocomplete="off" [attr.aria-invalid]="!!e_dni" [attr.aria-describedby]="(e_dni ? 'participante-dni-error ' : '') + 'participante-dni-ayuda'" />
+          <p class="campo__ayuda" id="participante-dni-ayuda">8 números y letra, sin espacios.</p>
+          @if (e_dni) {
+            <p class="campo__error" id="participante-dni-error">{{ e_dni }}</p>
+          }
+        </div>
+        @let e_fechaNacimiento = error('participante.fechaNacimiento');
+        <div class="campo" [class.campo--invalido]="e_fechaNacimiento">
+          <label class="campo__etiqueta" for="participante-fechaNacimiento">Fecha de nacimiento *</label>
+          <input class="campo__control" id="participante-fechaNacimiento" type="date" formControlName="fechaNacimiento" autocomplete="bday" [attr.aria-invalid]="!!e_fechaNacimiento" [attr.aria-describedby]="(e_fechaNacimiento ? 'participante-fechaNacimiento-error ' : '') + 'participante-fechaNacimiento-ayuda'" />
+          <p class="campo__ayuda" id="participante-fechaNacimiento-ayuda">Debes ser mayor de edad.</p>
+          @if (e_fechaNacimiento) {
+            <p class="campo__error" id="participante-fechaNacimiento-error">{{ e_fechaNacimiento }}</p>
+          }
+        </div>
+        @let e_email = error('participante.email');
+        <div class="campo" [class.campo--invalido]="e_email">
+          <label class="campo__etiqueta" for="participante-email">Correo electrónico *</label>
+          <input class="campo__control" id="participante-email" type="email" formControlName="email" autocomplete="email" [attr.aria-invalid]="!!e_email" [attr.aria-describedby]="e_email ? 'participante-email-error' : null" />
+          @if (e_email) {
+            <p class="campo__error" id="participante-email-error">{{ e_email }}</p>
+          }
+        </div>
+        @let e_telefono = error('participante.telefono');
+        <div class="campo" [class.campo--invalido]="e_telefono">
+          <label class="campo__etiqueta" for="participante-telefono">Teléfono *</label>
+          <input class="campo__control" id="participante-telefono" type="tel" formControlName="telefono" autocomplete="tel-national" inputmode="numeric" [attr.aria-invalid]="!!e_telefono" [attr.aria-describedby]="(e_telefono ? 'participante-telefono-error ' : '') + 'participante-telefono-ayuda'" />
+          <p class="campo__ayuda" id="participante-telefono-ayuda">9 dígitos, sin prefijo.</p>
+          @if (e_telefono) {
+            <p class="campo__error" id="participante-telefono-error">{{ e_telefono }}</p>
+          }
+        </div>
+        @let e_copiloto = error('participante.copiloto');
+        <div class="campo" [class.campo--invalido]="e_copiloto">
+          <label class="campo__etiqueta" for="participante-copiloto">Nombre del copiloto (opcional)</label>
+          <input class="campo__control" id="participante-copiloto" type="text" formControlName="copiloto" autocomplete="off" [attr.aria-invalid]="!!e_copiloto" [attr.aria-describedby]="e_copiloto ? 'participante-copiloto-error' : null" />
+          @if (e_copiloto) {
+            <p class="campo__error" id="participante-copiloto-error">{{ e_copiloto }}</p>
+          }
+        </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="formulario__grupo" formGroupName="vehiculo">
+          <legend class="formulario__leyenda">2. Datos del vehículo</legend>
+          <div class="formulario__rejilla">
+        @let e_marca = error('vehiculo.marca');
+        <div class="campo" [class.campo--invalido]="e_marca">
+          <label class="campo__etiqueta" for="vehiculo-marca">Marca *</label>
+          <input class="campo__control" id="vehiculo-marca" type="text" formControlName="marca" [attr.aria-invalid]="!!e_marca" [attr.aria-describedby]="e_marca ? 'vehiculo-marca-error' : null" />
+          @if (e_marca) {
+            <p class="campo__error" id="vehiculo-marca-error">{{ e_marca }}</p>
+          }
+        </div>
+        @let e_modelo = error('vehiculo.modelo');
+        <div class="campo" [class.campo--invalido]="e_modelo">
+          <label class="campo__etiqueta" for="vehiculo-modelo">Modelo *</label>
+          <input class="campo__control" id="vehiculo-modelo" type="text" formControlName="modelo" [attr.aria-invalid]="!!e_modelo" [attr.aria-describedby]="e_modelo ? 'vehiculo-modelo-error' : null" />
+          @if (e_modelo) {
+            <p class="campo__error" id="vehiculo-modelo-error">{{ e_modelo }}</p>
+          }
+        </div>
+        @let e_anio = error('vehiculo.anio');
+        <div class="campo" [class.campo--invalido]="e_anio">
+          <label class="campo__etiqueta" for="vehiculo-anio">Año de fabricación *</label>
+          <input class="campo__control" id="vehiculo-anio" type="number" formControlName="anio" inputmode="numeric" [attr.aria-invalid]="!!e_anio" [attr.aria-describedby]="(e_anio ? 'vehiculo-anio-error ' : '') + 'vehiculo-anio-ayuda'" />
+          <p class="campo__ayuda" id="vehiculo-anio-ayuda">Solo vehículos con más de 30 años (hasta {{ anioMaximo }}).</p>
+          @if (e_anio) {
+            <p class="campo__error" id="vehiculo-anio-error">{{ e_anio }}</p>
+          }
+        </div>
+        @let e_categoria = error('vehiculo.categoria');
+        <div class="campo" [class.campo--invalido]="e_categoria">
+          <label class="campo__etiqueta" for="vehiculo-categoria">Categoría *</label>
+          <select class="campo__control" id="vehiculo-categoria" formControlName="categoria" [attr.aria-invalid]="!!e_categoria" [attr.aria-describedby]="e_categoria ? 'vehiculo-categoria-error' : null">
+            <option value="" disabled>Selecciona una categoría</option>
+            @for (c of categorias; track c) {
+              <option [value]="c">{{ c }}</option>
+            }
+          </select>
+          @if (e_categoria) {
+            <p class="campo__error" id="vehiculo-categoria-error">{{ e_categoria }}</p>
+          }
+        </div>
+        @let e_matricula = error('vehiculo.matricula');
+        <div class="campo" [class.campo--invalido]="e_matricula">
+          <label class="campo__etiqueta" for="vehiculo-matricula">Matrícula *</label>
+          <input class="campo__control" id="vehiculo-matricula" type="text" formControlName="matricula" autocomplete="off" [attr.aria-invalid]="!!e_matricula" [attr.aria-describedby]="e_matricula ? 'vehiculo-matricula-error' : null" />
+          @if (e_matricula) {
+            <p class="campo__error" id="vehiculo-matricula-error">{{ e_matricula }}</p>
+          }
+        </div>
+        @let e_potencia = error('vehiculo.potencia');
+        <div class="campo" [class.campo--invalido]="e_potencia">
+          <label class="campo__etiqueta" for="vehiculo-potencia">Potencia (CV) *</label>
+          <input class="campo__control" id="vehiculo-potencia" type="number" formControlName="potencia" inputmode="numeric" [attr.aria-invalid]="!!e_potencia" [attr.aria-describedby]="e_potencia ? 'vehiculo-potencia-error' : null" />
+          @if (e_potencia) {
+            <p class="campo__error" id="vehiculo-potencia-error">{{ e_potencia }}</p>
+          }
+        </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="formulario__grupo">
+          <legend class="formulario__leyenda">3. Confirmación</legend>
+          @let e_comentarios = error('comentarios');
+          <div class="campo" [class.campo--invalido]="e_comentarios">
+            <label class="campo__etiqueta" for="comentarios">Comentarios (opcional)</label>
+            <textarea class="campo__control formulario__texto" id="comentarios" rows="4" formControlName="comentarios" [attr.aria-invalid]="!!e_comentarios" aria-describedby="comentarios-ayuda"></textarea>
+            <p class="campo__ayuda" id="comentarios-ayuda">Máximo 300 caracteres ({{ formulario.controls.comentarios.value.length }}/300).</p>
+            @if (e_comentarios) {
+              <p class="campo__error">{{ e_comentarios }}</p>
+            }
+          </div>
+
+          @let e_acepta = error('aceptaReglamento');
+          <div class="campo campo--casilla" [class.campo--invalido]="e_acepta">
+            <input class="campo__control" id="acepta" type="checkbox" formControlName="aceptaReglamento" [attr.aria-invalid]="!!e_acepta" [attr.aria-describedby]="e_acepta ? 'acepta-error' : null" />
+            <label class="campo__etiqueta" for="acepta">He leído y acepto el reglamento del rally y la política de privacidad *</label>
+            @if (e_acepta) {
+              <p class="campo__error formulario__error-casilla" id="acepta-error">{{ e_acepta }}</p>
+            }
+          </div>
+        </fieldset>
+
+        <div class="formulario__acciones">
+          <button class="boton boton--secundario" type="submit">Enviar inscripción</button>
+          <button class="boton boton--contorno" type="reset" (click)="intentoEnvio.set(false)">Borrar datos</button>
+        </div>
+      </form>
+    }
+  </div>
+</section>
