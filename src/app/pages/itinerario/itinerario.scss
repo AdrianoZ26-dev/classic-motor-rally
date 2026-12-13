@@ -142,19 +142,18 @@
     font-family: $fuente-tecnica;
     font-size: 15px;
     font-weight: $peso-negrita;
-    fill: $color-blanco;
+  }
+
+  &__marca {
+    fill: $color-verde-oscuro;
     stroke: $color-papel;
     stroke-width: 3;
 
-    &--meta rect { fill: $color-tinta; }
+    &--meta { fill: $color-tinta; }
   }
 
-  &__punto circle {
-    fill: $color-verde-oscuro;
-  }
-
-  &__punto text {
-    stroke: none;
+  &__numero {
+    fill: $color-blanco;
   }
 
   &__etiqueta {
@@ -162,6 +161,8 @@
     font-size: 14px;
     paint-order: stroke;
     fill: $color-tinta;
+    stroke: $color-papel;
+    stroke-width: 4px;
   }
 
   &__leyenda {
@@ -215,20 +216,16 @@
     border-bottom: $borde-fino;
   }
 
+  &__celda--cabecera {
+    font-family: $fuente-tecnica;
+    text-transform: uppercase;
+    color: $color-marfil;
+    background: $color-verde-carreras;
+  }
+
   &__fila:nth-child(odd) {
     background: $color-marfil;
   }
 }
 
-thead .tabla-etapas__celda {
-  font-family: $fuente-tecnica;
-  text-transform: uppercase;
-  color: $color-marfil;
-  background: $color-verde-carreras;
-}
 
-// Halo claro alrededor de las etiquetas para que se lean sobre la línea
-.mapa-ruta__punto .mapa-ruta__etiqueta {
-  stroke: $color-papel;
-  stroke-width: 4px;
-}
