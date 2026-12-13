@@ -30,6 +30,12 @@ jobs:
       # GitHub Pages no conoce las rutas de Angular: 404.html = index.html
       # permite abrir directamente /guia-estilo, /catalogo, etc.
       - run: cp dist/classic-motor/browser/index.html dist/classic-motor/browser/404.html
+      # Las secciones principales responden 200 al abrirlas directamente
+      - run: |
+          for ruta in catalogo itinerario inscripcion guia-estilo; do
+            mkdir -p dist/classic-motor/browser/$ruta
+            cp dist/classic-motor/browser/index.html dist/classic-motor/browser/$ruta/index.html
+          done
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist/classic-motor/browser
