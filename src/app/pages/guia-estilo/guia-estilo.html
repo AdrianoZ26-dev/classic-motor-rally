@@ -1,0 +1,199 @@
+<section class="seccion" aria-labelledby="guia-titulo">
+  <div class="seccion__contenedor">
+    <p class="seccion__antetitulo">Sistema de diseño</p>
+    <h1 class="seccion__titulo" id="guia-titulo">Guía de estilo interactiva</h1>
+    <p class="seccion__intro">
+      Tokens de diseño leídos en vivo desde <code>_variables.scss</code>, jerarquía tipográfica,
+      botones en todos sus estados y componentes base de la interfaz.
+    </p>
+
+    <nav class="guia__indice" aria-label="Secciones de la guía">
+      <a class="guia__ancla" href="/guia-estilo#paleta" (click)="$event.preventDefault(); irA('paleta')">Paleta</a>
+      <a class="guia__ancla" href="/guia-estilo#tipografia" (click)="$event.preventDefault(); irA('tipografia')">Tipografía</a>
+      <a class="guia__ancla" href="/guia-estilo#espaciados" (click)="$event.preventDefault(); irA('espaciados')">Espaciados</a>
+      <a class="guia__ancla" href="/guia-estilo#botones" (click)="$event.preventDefault(); irA('botones')">Botones</a>
+      <a class="guia__ancla" href="/guia-estilo#componentes" (click)="$event.preventDefault(); irA('componentes')">Componentes</a>
+      <a class="guia__ancla" href="/guia-estilo#responsive" (click)="$event.preventDefault(); irA('responsive')">Responsive</a>
+    </nav>
+
+    <!-- 1. Paleta -->
+    <section class="guia__bloque" id="paleta" tabindex="-1" aria-labelledby="paleta-titulo">
+      <h2 class="guia__titulo" id="paleta-titulo">1. Paleta cromática</h2>
+      <p>El ratio de contraste se calcula en el navegador según la fórmula WCAG 2.x (AA texto normal ≥ 4.5).</p>
+      <ul class="paleta">
+        @for (c of paleta(); track c.token) {
+          <li class="paleta__muestra">
+            <span class="paleta__color" [style.background-color]="'var(--color-' + c.token + ')'" aria-hidden="true"></span>
+            <span class="paleta__info">
+              <code class="paleta__token">{{ c.nombre }}</code>
+              <span class="paleta__hex">{{ c.hex }}</span>
+              <span class="paleta__uso">{{ c.uso }}</span>
+              <span class="paleta__contraste">
+                Blanco {{ c.contrasteBlanco }}:1 · Tinta {{ c.contrasteTinta }}:1
+              </span>
+            </span>
+          </li>
+        }
+      </ul>
+    </section>
+
+    <!-- 2. Tipografía -->
+    <section class="guia__bloque" id="tipografia" tabindex="-1" aria-labelledby="tipografia-titulo">
+      <h2 class="guia__titulo" id="tipografia-titulo">2. Jerarquía tipográfica</h2>
+      <div class="tipos">
+        <div class="tipos__familia">
+          <p class="tipos__muestra tipos__muestra--titulos">Playfair Display</p>
+          <code>$fuente-titulos</code> · Títulos, elegancia clásica
+        </div>
+        <div class="tipos__familia">
+          <p class="tipos__muestra tipos__muestra--texto">Source Sans 3</p>
+          <code>$fuente-texto</code> · Texto de lectura
+        </div>
+        <div class="tipos__familia">
+          <p class="tipos__muestra tipos__muestra--tecnica">IBM Plex Mono</p>
+          <code>$fuente-tecnica</code> · Datos técnicos y cronometraje
+        </div>
+      </div>
+
+      <div class="tipos__escala">
+        <h1>Rally Classic Motor <small class="tipos__token">h1 · $texto-2xl → $texto-3xl</small></h1>
+        <h2>Vehículos destacados <small class="tipos__token">h2 · $texto-xl → $texto-2xl</small></h2>
+        <h3>Ficha técnica <small class="tipos__token">h3 · $texto-md → $texto-lg</small></h3>
+        <p>
+          Párrafo base ($texto-base, interlineado 1.6). Los automóviles de época combinan la
+          sobriedad del diseño con la precisión de la mecánica. <a href="/guia-estilo" (click)="$event.preventDefault()">Ejemplo de enlace</a>.
+        </p>
+        <p class="tipos__pequeno">Texto pequeño ($texto-sm) para notas y ayudas.</p>
+        <p class="tipos__tecnico">TRAMO 3 · MEDIA 45 KM/H · 17,6 KM</p>
+      </div>
+    </section>
+
+    <!-- 3. Espaciados -->
+    <section class="guia__bloque" id="espaciados" tabindex="-1" aria-labelledby="espaciados-titulo">
+      <h2 class="guia__titulo" id="espaciados-titulo">3. Escala de espaciados</h2>
+      <ul class="espacios">
+        @for (n of espacios; track n) {
+          <li class="espacios__fila">
+            <code class="espacios__token">$espacio-{{ n }}</code>
+            <span class="espacios__barra" [style.width]="'var(--espacio-' + n + ')'" aria-hidden="true"></span>
+          </li>
+        }
+      </ul>
+    </section>
+
+    <!-- 4. Botones -->
+    <section class="guia__bloque" id="botones" tabindex="-1" aria-labelledby="botones-titulo">
+      <h2 class="guia__titulo" id="botones-titulo">4. Botones y estados</h2>
+      <p>
+        Los estados se muestran fijados con modificadores BEM (<code>boton--hover</code>,
+        <code>boton--foco</code>…) para poder compararlos. La última fila es interactiva:
+        pasa el ratón o navega con <kbd>Tab</kbd>.
+      </p>
+      <div class="tabla-botones" role="region" aria-label="Matriz de botones" tabindex="0">
+        <table class="tabla-botones__tabla">
+          <thead>
+            <tr>
+              <th class="tabla-botones__celda" scope="col">Variante</th>
+              @for (e of estadosBoton; track e.texto) {
+                <th class="tabla-botones__celda" scope="col">{{ e.texto }}</th>
+              }
+            </tr>
+          </thead>
+          <tbody>
+            @for (v of variantesBoton; track v.texto) {
+              <tr>
+                <th class="tabla-botones__celda" scope="row"><code>{{ v.modificador || '.boton' }}</code></th>
+                @for (e of estadosBoton; track e.texto) {
+                  <td class="tabla-botones__celda">
+                    <span class="boton boton--pequeno {{ v.modificador }} {{ e.modificador }}" aria-hidden="true">{{ v.texto }}</span>
+                  </td>
+                }
+              </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="guia__subtitulo">En vivo</h3>
+      <div class="guia__fila">
+        <button class="boton" type="button">Primario</button>
+        <button class="boton boton--secundario" type="button">Secundario</button>
+        <button class="boton boton--contorno" type="button">Contorno</button>
+        <button class="boton boton--cromado" type="button">Cromado</button>
+        <button class="boton" type="button" disabled>Deshabilitado</button>
+        <button class="boton boton--pequeno" type="button">Pequeño</button>
+      </div>
+    </section>
+
+    <!-- 5. Componentes base -->
+    <section class="guia__bloque" id="componentes" tabindex="-1" aria-labelledby="componentes-titulo">
+      <h2 class="guia__titulo" id="componentes-titulo">5. Componentes base</h2>
+
+      <h3 class="guia__subtitulo">Insignias</h3>
+      <div class="guia__fila">
+        <span class="insignia">Gran Turismo</span>
+        <span class="insignia insignia--burdeos">Regularidad</span>
+        <span class="insignia insignia--cuero">Social</span>
+        <span class="insignia insignia--cromo">Preguerra</span>
+      </div>
+
+      <h3 class="guia__subtitulo">Campos de formulario</h3>
+      <div class="guia__rejilla">
+        <div class="campo">
+          <label class="campo__etiqueta" for="demo-normal">Campo normal</label>
+          <input class="campo__control" id="demo-normal" type="text" placeholder="Escribe aquí" aria-describedby="demo-normal-ayuda" />
+          <p class="campo__ayuda" id="demo-normal-ayuda">Texto de ayuda del campo.</p>
+        </div>
+        <div class="campo campo--invalido">
+          <label class="campo__etiqueta" for="demo-error">Campo con error</label>
+          <input class="campo__control" id="demo-error" type="email" value="correo-no-valido" aria-invalid="true" aria-describedby="demo-error-msg" />
+          <p class="campo__error" id="demo-error-msg">Introduce un correo electrónico válido.</p>
+        </div>
+        <div class="campo">
+          <label class="campo__etiqueta" for="demo-select">Desplegable</label>
+          <select class="campo__control" id="demo-select">
+            <option>Roadster</option>
+            <option>Coupé</option>
+          </select>
+        </div>
+        <div class="campo campo--casilla">
+          <input class="campo__control" id="demo-check" type="checkbox" checked />
+          <label class="campo__etiqueta" for="demo-check">Casilla de verificación</label>
+        </div>
+      </div>
+
+      <h3 class="guia__subtitulo">Alertas</h3>
+      <div class="guia__rejilla">
+        <div class="alerta alerta--exito"><p class="alerta__titulo">Éxito</p><p>Inscripción recibida.</p></div>
+        <div class="alerta alerta--aviso"><p class="alerta__titulo">Aviso</p><p>Quedan pocas plazas.</p></div>
+        <div class="alerta alerta--error"><p class="alerta__titulo">Error</p><p>Revisa el formulario.</p></div>
+      </div>
+
+      <h3 class="guia__subtitulo">Datos técnicos</h3>
+      <dl class="dato-tecnico">
+        <div class="dato-tecnico__fila"><dt class="dato-tecnico__nombre">Potencia</dt><dd class="dato-tecnico__valor">265 CV</dd></div>
+        <div class="dato-tecnico__fila"><dt class="dato-tecnico__nombre">Cilindrada</dt><dd class="dato-tecnico__valor">3781 cc</dd></div>
+      </dl>
+
+      <h3 class="guia__subtitulo">Tarjeta de vehículo</h3>
+      <div class="guia__tarjeta">
+        @if (vehiculoEjemplo(); as v) {
+          <app-vehiculo-tarjeta [vehiculo]="v" />
+        }
+      </div>
+    </section>
+
+    <!-- 6. Responsive -->
+    <section class="guia__bloque" id="responsive" tabindex="-1" aria-labelledby="responsive-titulo">
+      <h2 class="guia__titulo" id="responsive-titulo">6. Puntos de ruptura (Mobile-First)</h2>
+      <p class="guia__ancho" role="status">
+        Ancho actual: <strong>{{ anchoVentana() }}px</strong> → {{ puntoActivo() }}
+      </p>
+      <ul class="puntos">
+        <li class="puntos__item puntos__item--movil"><code>$bp-movil</code> 375px · estilos base</li>
+        <li class="puntos__item puntos__item--tablet"><code>$bp-tablet</code> 768px · <code>&#64;include desde(tablet)</code></li>
+        <li class="puntos__item puntos__item--escritorio"><code>$bp-escritorio</code> 1440px · <code>&#64;include desde(escritorio)</code></li>
+      </ul>
+    </section>
+  </div>
+</section>

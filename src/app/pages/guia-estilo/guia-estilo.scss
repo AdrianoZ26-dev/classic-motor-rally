@@ -1,0 +1,247 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+// Bloque "guia"
+.guia {
+  &__indice {
+    position: sticky;
+    top: 70px;
+    z-index: 5;
+    display: flex;
+    flex-wrap: wrap;
+    gap: $espacio-2;
+    margin-block: $espacio-5;
+    padding: $espacio-3;
+    background: $color-papel;
+    border: $borde-fino;
+    border-radius: $radio-md;
+    box-shadow: $sombra-suave;
+  }
+
+  &__ancla {
+    padding: $espacio-1 $espacio-3;
+    font-family: $fuente-tecnica;
+    font-size: $texto-sm;
+    text-decoration: none;
+    border-radius: $radio-redondo;
+
+    &:hover { background: #efe4d3; }
+  }
+
+  &__bloque {
+    margin-top: $espacio-7;
+    padding-top: $espacio-5;
+    border-top: 2px solid $color-cuero-claro;
+    scroll-margin-top: 160px;
+  }
+
+  &__bloque:focus {
+    outline: none;
+  }
+
+  &__subtitulo {
+    margin-top: $espacio-6;
+  }
+
+  &__fila {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: $espacio-3;
+  }
+
+  &__rejilla {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $espacio-4;
+  }
+
+  &__tarjeta {
+    max-width: 360px;
+  }
+
+  &__ancho {
+    font-family: $fuente-tecnica;
+  }
+
+  @include desde(tablet) {
+    &__indice { top: 90px; }
+
+    &__rejilla { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  @include desde(escritorio) {
+    &__rejilla { grid-template-columns: repeat(3, 1fr); }
+  }
+}
+
+// Bloque "paleta"
+.paleta {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $espacio-4;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  &__muestra {
+    overflow: hidden;
+    background: $color-papel;
+    border: $borde-fino;
+    border-radius: $radio-md;
+  }
+
+  &__color {
+    display: block;
+    height: 80px;
+    border-bottom: $borde-fino;
+  }
+
+  &__info {
+    display: flex;
+    flex-direction: column;
+    gap: $espacio-1;
+    padding: $espacio-3;
+  }
+
+  &__token {
+    font-weight: $peso-medio;
+    color: $color-verde-oscuro;
+  }
+
+  &__hex,
+  &__contraste {
+    font-family: $fuente-tecnica;
+    font-size: $texto-sm;
+  }
+
+  &__uso {
+    font-size: $texto-sm;
+    color: $color-texto-suave;
+  }
+
+  @include desde(tablet) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  @include desde(escritorio) {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+// Bloque "tipos"
+.tipos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $espacio-4;
+  margin-bottom: $espacio-6;
+
+  &__familia {
+    padding: $espacio-4;
+    background: $color-papel;
+    border: $borde-fino;
+    border-radius: $radio-md;
+  }
+
+  &__muestra {
+    margin-bottom: $espacio-2;
+    font-size: $texto-xl;
+
+    &--titulos { font-family: $fuente-titulos; font-weight: $peso-negrita; }
+    &--texto { font-family: $fuente-texto; }
+    &--tecnica { font-family: $fuente-tecnica; }
+  }
+
+  &__escala {
+    padding: $espacio-5;
+    background: $color-papel;
+    border-left: 6px solid $color-verde-carreras;
+  }
+
+  &__token {
+    display: block;
+    font-family: $fuente-tecnica;
+    font-size: $texto-xs;
+    font-weight: $peso-normal;
+    color: $color-texto-suave;
+  }
+
+  &__pequeno {
+    font-size: $texto-sm;
+  }
+
+  &__tecnico {
+    font-family: $fuente-tecnica;
+    letter-spacing: 0.1em;
+    color: $color-burdeos;
+  }
+
+  @include desde(tablet) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+// Bloque "espacios"
+.espacios {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  &__fila {
+    display: flex;
+    align-items: center;
+    gap: $espacio-4;
+    padding-block: $espacio-1;
+  }
+
+  &__token {
+    width: 90px;
+    font-size: $texto-sm;
+  }
+
+  &__barra {
+    height: 18px;
+    background: $color-cuero;
+    border-radius: $radio-sm;
+  }
+}
+
+// Bloque "tabla-botones"
+.tabla-botones {
+  overflow-x: auto;
+  background: $color-papel;
+  border: $borde-fino;
+  border-radius: $radio-md;
+
+  &__tabla {
+    min-width: 720px;
+    border-collapse: collapse;
+  }
+
+  &__celda {
+    padding: $espacio-3;
+    font-size: $texto-sm;
+    text-align: left;
+    border-bottom: $borde-fino;
+  }
+}
+
+// Bloque "puntos" (breakpoints)
+.puntos {
+  display: grid;
+  gap: $espacio-2;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  &__item {
+    padding: $espacio-3;
+    color: $color-marfil;
+    background: $color-cromo-oscuro;
+    border-radius: $radio-sm;
+
+    &--movil { width: 40%; min-width: 260px; background: $color-cuero; }
+    &--tablet { width: 70%; min-width: 260px; background: $color-burdeos; }
+    &--escritorio { width: 100%; background: $color-verde-carreras; }
+  }
+}
