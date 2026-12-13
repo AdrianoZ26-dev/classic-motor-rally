@@ -1,0 +1,122 @@
+<section class="seccion" aria-labelledby="catalogo-titulo">
+  <div class="seccion__contenedor">
+    <p class="seccion__antetitulo">Participantes</p>
+    <h1 class="seccion__titulo" id="catalogo-titulo">Catálogo de vehículos</h1>
+    <p class="seccion__intro">
+      Filtra la parrilla por categoría, época o potencia. Los resultados se actualizan
+      al instante mientras escribes.
+    </p>
+
+    <div class="catalogo">
+      <!-- Panel de filtros -->
+      <form class="filtros" role="search" aria-label="Filtrar vehículos" (submit)="$event.preventDefault()">
+        <h2 class="filtros__titulo">Filtros</h2>
+
+        <div class="campo">
+          <label class="campo__etiqueta" for="filtro-texto">Buscar marca, modelo o país</label>
+          <input
+            class="campo__control"
+            id="filtro-texto"
+            type="search"
+            placeholder="Ej.: Porsche"
+            autocomplete="off"
+            [value]="texto()"
+            (input)="texto.set(leerValor($event))"
+          />
+        </div>
+
+        <div class="campo">
+          <label class="campo__etiqueta" for="filtro-categoria">Categoría</label>
+          <select
+            class="campo__control"
+            id="filtro-categoria"
+            [value]="categoria()"
+            (change)="categoria.set(leerValor($event))"
+          >
+            <option value="todas">Todas las categorías</option>
+            @for (c of categorias(); track c) {
+              <option [value]="c">{{ c }}</option>
+            }
+          </select>
+        </div>
+
+        <div class="campo">
+          <label class="campo__etiqueta" for="filtro-epoca">Época</label>
+          <select
+            class="campo__control"
+            id="filtro-epoca"
+            [value]="epoca()"
+            (change)="epoca.set(leerValor($event))"
+          >
+            <option value="todas">Todas las épocas</option>
+            @for (e of epocas; track e.valor) {
+              <option [value]="e.valor">{{ e.texto }}</option>
+            }
+          </select>
+        </div>
+
+        <div class="campo">
+          <label class="campo__etiqueta" for="filtro-potencia">
+            Potencia mínima: <output class="filtros__salida" for="filtro-potencia">{{ potenciaMinima() }} CV</output>
+          </label>
+          <input
+            class="filtros__rango"
+            id="filtro-potencia"
+            type="range"
+            min="0"
+            step="10"
+            [max]="potenciaMaxima()"
+            [value]="potenciaMinima()"
+            (input)="potenciaMinima.set(+leerValor($event))"
+          />
+        </div>
+
+        <div class="campo">
+          <label class="campo__etiqueta" for="filtro-orden">Ordenar por</label>
+          <select
+            class="campo__control"
+            id="filtro-orden"
+            [value]="orden()"
+            (change)="cambiarOrden(leerValor($event))"
+          >
+            <option value="dorsal">Dorsal</option>
+            <option value="anio-asc">Año (más antiguo primero)</option>
+            <option value="anio-desc">Año (más moderno primero)</option>
+            <option value="potencia-desc">Potencia (mayor primero)</option>
+          </select>
+        </div>
+
+        <button
+          class="boton boton--contorno boton--bloque"
+          type="button"
+          [disabled]="!hayFiltrosActivos()"
+          (click)="limpiarFiltros()"
+        >Limpiar filtros</button>
+      </form>
+
+      <!-- Resultados -->
+      <div class="catalogo__resultados">
+        <p class="catalogo__contador" role="status" aria-live="polite">
+          @if (cargado()) {
+            {{ totalResultados() }} de {{ vehiculos().length }} vehículos
+          } @else {
+            Cargando vehículos…
+          }
+        </p>
+
+        <div class="catalogo__rejilla">
+          @for (vehiculo of vehiculosFiltrados(); track vehiculo.id) {
+            <app-vehiculo-tarjeta [vehiculo]="vehiculo" />
+          } @empty {
+            @if (cargado()) {
+              <div class="alerta alerta--aviso catalogo__vacio">
+                <p class="alerta__titulo">Sin coincidencias</p>
+                <p>Ningún vehículo cumple esos filtros. Prueba a ampliarlos.</p>
+              </div>
+            }
+          }
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

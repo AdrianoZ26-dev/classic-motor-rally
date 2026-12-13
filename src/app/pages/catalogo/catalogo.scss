@@ -1,0 +1,73 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+// Bloque "catalogo": filtros + resultados
+.catalogo {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $espacio-6;
+  margin-top: $espacio-6;
+
+  &__contador {
+    margin-bottom: $espacio-4;
+    font-family: $fuente-tecnica;
+    font-size: $texto-sm;
+    color: $color-texto-suave;
+  }
+
+  &__rejilla {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $espacio-5;
+  }
+
+  &__vacio {
+    grid-column: 1 / -1;
+  }
+
+  @include desde(tablet) {
+    grid-template-columns: 240px 1fr;
+    align-items: start;
+
+    &__rejilla { grid-template-columns: repeat(2, 1fr); }
+  }
+
+  @include desde(escritorio) {
+    grid-template-columns: 280px 1fr;
+
+    &__rejilla { grid-template-columns: repeat(3, 1fr); }
+  }
+}
+
+// Bloque "filtros"
+.filtros {
+  display: flex;
+  flex-direction: column;
+  gap: $espacio-4;
+  padding: $espacio-5;
+  background: $color-superficie;
+  border: $borde-fino;
+  border-left: 6px solid $color-verde-carreras;
+  border-radius: $radio-md;
+
+  &__titulo {
+    margin: 0;
+    font-size: $texto-md;
+  }
+
+  &__salida {
+    font-family: $fuente-tecnica;
+    color: $color-burdeos;
+  }
+
+  &__rango {
+    width: 100%;
+    min-height: 44px;
+    accent-color: $color-verde-carreras;
+  }
+
+  @include desde(tablet) {
+    position: sticky;
+    top: 110px;
+  }
+}
