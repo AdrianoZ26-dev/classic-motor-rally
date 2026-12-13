@@ -31,6 +31,8 @@ export class Catalogo {
   protected readonly vehiculos = this.vehiculosService.vehiculos;
   protected readonly cargado = this.vehiculosService.cargado;
 
+  // Las signals son variables que cambian de valor y notifica a Angular
+  // se cambian con texto.set asi angular sabe que cambiar en la pantalla
   // ---- Estado de los filtros (signals escribibles) ----
   protected readonly texto = signal('');
   protected readonly categoria = signal('todas');
@@ -57,6 +59,8 @@ export class Catalogo {
     Math.max(0, ...this.vehiculos().map((v) => v.potenciaCv)),
   );
 
+  // los computed se recalculan cuando una signal cambia y asi se recalculan
+  // si no cambia solo reutiliza lo que ya tenia
   /** Lista filtrada y ordenada en tiempo real. */
   protected readonly vehiculosFiltrados = computed(() => {
     const texto = this.normalizar(this.texto());
@@ -115,6 +119,7 @@ export class Catalogo {
     }
   }
 
+  // Esto es para mejorar el resultado del buscador
   /** Minúsculas y sin tildes, para que "citroen" encuentre "Citroën". */
   private normalizar(valor: string): string {
     return valor.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();

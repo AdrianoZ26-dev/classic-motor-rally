@@ -4,6 +4,8 @@ import { Routes } from '@angular/router';
  * Cada sección es un Standalone Component cargado de forma diferida (loadComponent).
  * La propiedad title cambia el <title> del documento en cada página.
  */
+// la pagina se descarga solo cuando se entra no esta todo desde un principio 
+// basicamente se carga por chunks como en el minecraft xd
 export const routes: Routes = [
   {
     path: '',

@@ -5,6 +5,8 @@
   display: block;
 }
 
+//  el bloque es la tarjeta, el elemento son las  cosas de la tarjeta
+// y los modificadores son elementos que cambian el estilo de algun componente nuestro
 .tarjeta {
   display: flex;
   flex-direction: column;

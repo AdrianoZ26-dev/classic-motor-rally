@@ -11,6 +11,7 @@ import { Vehiculo } from '../models/vehiculo.model';
 export class VehiculosService {
   private readonly http = inject(HttpClient);
 
+  // esto devuelve un observable que empieza con [] y luego se llena leyendo el json
   /** Lista completa de vehículos (array vacío mientras carga). */
   readonly vehiculos = toSignal(this.http.get<Vehiculo[]>('data/vehiculos.json'), {
     initialValue: [] as Vehiculo[],

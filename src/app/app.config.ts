@@ -10,6 +10,8 @@ import { routes } from './app.routes';
 export const appConfig: ApplicationConfig = {
   providers: [
     provideBrowserGlobalErrorListeners(),
+    // esto es complicado de entender xd pero activa el sistema de rutas de angular
+    // en sus imports llama a lo que necesita y la config globar va aqui
     // Enrutado nativo de Angular para todas las secciones + /guia-estilo
     provideRouter(
       routes,
