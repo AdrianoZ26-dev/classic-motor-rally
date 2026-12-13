@@ -1,0 +1,116 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+// Bloque "migas" (breadcrumb)
+.migas {
+  margin-bottom: $espacio-5;
+
+  &__lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: $espacio-2;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: $texto-sm;
+  }
+
+  &__elemento + &__elemento::before {
+    content: '/';
+    margin-right: $espacio-2;
+    color: $color-cromo-oscuro;
+  }
+}
+
+// Bloque "ficha"
+.ficha {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $espacio-5;
+
+  &__titulo {
+    margin-bottom: $espacio-2;
+  }
+
+  &__anio {
+    font-family: $fuente-tecnica;
+    color: $color-burdeos;
+  }
+
+  &__figura {
+    margin: 0;
+    padding: $espacio-2;
+    background: linear-gradient(180deg, $color-cromo-claro, $color-cromo-oscuro);
+    border-radius: $radio-lg;
+  }
+
+  &__imagen {
+    width: 100%;
+    border-radius: $radio-md;
+  }
+
+  &__cuerpo {
+    display: grid;
+    gap: $espacio-6;
+  }
+
+  &__bloque {
+    padding: $espacio-5;
+    background: $color-superficie;
+    border: $borde-fino;
+    border-radius: $radio-md;
+  }
+
+  &__subtitulo {
+    padding-bottom: $espacio-2;
+    font-size: $texto-lg;
+    border-bottom: 2px solid $color-cuero-claro;
+  }
+
+  @include desde(tablet) {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+
+    &__cuerpo,
+    &__pie { grid-column: 1 / -1; }
+  }
+
+  @include desde(escritorio) {
+    &__cuerpo { grid-template-columns: 2fr 1fr; }
+
+    &__bloque:first-child { grid-row: span 2; }
+  }
+}
+
+// Bloque "historial" (línea temporal)
+.historial {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-left: 3px solid $color-cuero;
+
+  &__hito {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding: 0 0 $espacio-4 $espacio-5;
+  }
+
+  &__hito::before {
+    content: '';
+    position: absolute;
+    top: 6px;
+    left: -9px;
+    width: 15px;
+    height: 15px;
+    background: $color-papel;
+    border: 3px solid $color-verde-carreras;
+    border-radius: 50%;
+  }
+
+  &__anio {
+    font-family: $fuente-tecnica;
+    font-weight: $peso-medio;
+    color: $color-burdeos;
+  }
+}

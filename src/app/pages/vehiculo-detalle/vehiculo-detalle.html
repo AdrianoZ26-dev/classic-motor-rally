@@ -1,0 +1,72 @@
+<section class="seccion">
+  <div class="seccion__contenedor">
+    <nav class="migas" aria-label="Ruta de navegación">
+      <ol class="migas__lista">
+        <li class="migas__elemento"><a class="migas__enlace" routerLink="/">Inicio</a></li>
+        <li class="migas__elemento"><a class="migas__enlace" routerLink="/catalogo">Catálogo</a></li>
+        <li class="migas__elemento" aria-current="page">{{ vehiculo()?.marca ?? 'Ficha' }}</li>
+      </ol>
+    </nav>
+
+    @if (vehiculo(); as v) {
+      <article class="ficha">
+        <header class="ficha__cabecera">
+          <p class="seccion__antetitulo">Dorsal {{ v.dorsal }} · {{ v.categoria }}</p>
+          <h1 class="ficha__titulo">{{ v.marca }} {{ v.modelo }}</h1>
+          <p class="ficha__anio">{{ v.anio }} · {{ antiguedad() }} años de historia</p>
+        </header>
+
+        <figure class="ficha__figura">
+          <img class="ficha__imagen" [src]="v.imagen" [alt]="v.imagenAlt" width="400" height="200" />
+        </figure>
+
+        <div class="ficha__cuerpo">
+          <section class="ficha__bloque" aria-labelledby="ficha-tecnica">
+            <h2 class="ficha__subtitulo" id="ficha-tecnica">Ficha técnica</h2>
+            <dl class="dato-tecnico">
+              <div class="dato-tecnico__fila"><dt class="dato-tecnico__nombre">Año</dt><dd class="dato-tecnico__valor">{{ v.anio }}</dd></div>
+              <div class="dato-tecnico__fila"><dt class="dato-tecnico__nombre">Categoría</dt><dd class="dato-tecnico__valor">{{ v.categoria }}</dd></div>
+              <div class="dato-tecnico__fila"><dt class="dato-tecnico__nombre">Potencia</dt><dd class="dato-tecnico__valor">{{ v.potenciaCv }} CV</dd></div>
+              <div class="dato-tecnico__fila"><dt class="dato-tecnico__nombre">Cilindrada</dt><dd class="dato-tecnico__valor">{{ v.cilindradaCc | number }} cc</dd></div>
+              <div class="dato-tecnico__fila"><dt class="dato-tecnico__nombre">Motor</dt><dd class="dato-tecnico__valor">{{ v.motor }}</dd></div>
+              <div class="dato-tecnico__fila"><dt class="dato-tecnico__nombre">Velocidad máx.</dt><dd class="dato-tecnico__valor">{{ v.velocidadMaxKmh }} km/h</dd></div>
+              <div class="dato-tecnico__fila"><dt class="dato-tecnico__nombre">País</dt><dd class="dato-tecnico__valor">{{ v.pais }}</dd></div>
+              <div class="dato-tecnico__fila"><dt class="dato-tecnico__nombre">Color</dt><dd class="dato-tecnico__valor">{{ v.color }}</dd></div>
+              <div class="dato-tecnico__fila"><dt class="dato-tecnico__nombre">Piloto</dt><dd class="dato-tecnico__valor">{{ v.piloto }}</dd></div>
+              <div class="dato-tecnico__fila"><dt class="dato-tecnico__nombre">Copiloto</dt><dd class="dato-tecnico__valor">{{ v.copiloto }}</dd></div>
+            </dl>
+          </section>
+
+          <section class="ficha__bloque" aria-labelledby="ficha-descripcion">
+            <h2 class="ficha__subtitulo" id="ficha-descripcion">Descripción</h2>
+            <p>{{ v.descripcion }}</p>
+          </section>
+
+          <section class="ficha__bloque" aria-labelledby="ficha-historial">
+            <h2 class="ficha__subtitulo" id="ficha-historial">Historial</h2>
+            <ol class="historial">
+              @for (h of v.historial; track h.anio + h.hito) {
+                <li class="historial__hito">
+                  <span class="historial__anio">{{ h.anio }}</span>
+                  <span class="historial__texto">{{ h.hito }}</span>
+                </li>
+              }
+            </ol>
+          </section>
+        </div>
+
+        <footer class="ficha__pie">
+          <a class="boton boton--contorno" routerLink="/catalogo">← Volver al catálogo</a>
+        </footer>
+      </article>
+    } @else if (cargado()) {
+      <div class="alerta alerta--error">
+        <h1 class="alerta__titulo">Vehículo no encontrado</h1>
+        <p>No existe ningún vehículo con ese identificador.</p>
+        <a class="boton" routerLink="/catalogo">Ir al catálogo</a>
+      </div>
+    } @else {
+      <p role="status">Cargando ficha técnica…</p>
+    }
+  </div>
+</section>
