@@ -1,0 +1,152 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+// Bloque "cabecera"
+.cabecera {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  color: $color-marfil;
+  background-color: $color-verde-carreras;
+  border-bottom: 4px solid $color-cromo;
+  box-shadow: $sombra-media;
+
+  // Sobre fondo verde el foco se pinta en latón para mantener el contraste
+  &__marca:focus-visible,
+  &__boton-menu:focus-visible {
+    @include foco($color-foco-oscuro);
+  }
+
+  &__contenedor {
+    @include contenedor;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: $espacio-3;
+    padding-block: $espacio-3;
+  }
+
+  &__marca {
+    display: flex;
+    align-items: center;
+    gap: $espacio-3;
+    color: inherit;
+    text-decoration: none;
+  }
+
+  &__logo {
+    width: 44px;
+    height: 44px;
+    color: $color-laton;
+  }
+
+  &__textos {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__nombre {
+    font-family: $fuente-titulos;
+    font-size: $texto-md;
+    font-weight: $peso-negrita;
+    line-height: 1.1;
+  }
+
+  &__subtitulo {
+    font-family: $fuente-tecnica;
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: $color-cromo;
+  }
+
+  &__boton-menu {
+    display: inline-flex;
+    align-items: center;
+    gap: $espacio-2;
+    min-height: 44px;
+    padding: $espacio-2 $espacio-3;
+    font: inherit;
+    font-weight: $peso-medio;
+    color: $color-marfil;
+    background: transparent;
+    border: 1px solid $color-cromo;
+    border-radius: $radio-sm;
+    cursor: pointer;
+
+    @include desde(tablet) { display: none; }
+  }
+
+  &__icono-menu {
+    position: relative;
+    width: 18px;
+    height: 2px;
+    background: currentColor;
+    box-shadow: 0 -6px 0 currentColor, 0 6px 0 currentColor;
+    transition: transform $transicion;
+
+    &--abierto { transform: rotate(90deg); }
+  }
+
+  @include desde(movil) {
+    &__nombre { font-size: $texto-lg; }
+  }
+}
+
+// Bloque "navegacion"
+.navegacion {
+  display: none;
+  flex-basis: 100%;
+
+  &--abierta { display: block; }
+
+  &__lista {
+    display: flex;
+    flex-direction: column;
+    gap: $espacio-1;
+    margin: 0;
+    padding: $espacio-2 0;
+    list-style: none;
+  }
+
+  &__enlace {
+    display: block;
+    padding: $espacio-3 $espacio-3;
+    font-weight: $peso-medio;
+    letter-spacing: 0.03em;
+    color: $color-marfil;
+    text-decoration: none;
+    border-bottom: 2px solid transparent;
+
+    &:hover {
+      color: $color-laton;
+      border-bottom-color: $color-laton;
+    }
+
+    &:focus-visible { @include foco($color-foco-oscuro); }
+
+    &--activo {
+      color: $color-laton;
+      border-bottom-color: $color-laton;
+    }
+  }
+
+  @include desde(tablet) {
+    display: block;
+    flex-basis: auto;
+
+    &__lista {
+      flex-direction: row;
+      padding: 0;
+    }
+
+    &__enlace { padding: $espacio-2; }
+  }
+
+  @include desde(escritorio) {
+    &__lista { gap: $espacio-4; }
+
+    &__enlace { font-size: $texto-md; }
+  }
+}

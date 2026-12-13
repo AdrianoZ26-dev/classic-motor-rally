@@ -83,3 +83,26 @@ svg {
     scroll-behavior: auto !important;
   }
 }
+
+// Los tokens SCSS se publican también como custom properties para que
+// la guía de estilo (/guia-estilo) los lea en vivo desde el navegador.
+:root {
+  @each $nombre, $valor in $paleta {
+    --color-#{$nombre}: #{$valor};
+  }
+
+  --fuente-titulos: #{$fuente-titulos};
+  --fuente-texto: #{$fuente-texto};
+  --fuente-tecnica: #{$fuente-tecnica};
+  --espacio-1: #{$espacio-1};
+  --espacio-2: #{$espacio-2};
+  --espacio-3: #{$espacio-3};
+  --espacio-4: #{$espacio-4};
+  --espacio-5: #{$espacio-5};
+  --espacio-6: #{$espacio-6};
+  --espacio-7: #{$espacio-7};
+  --espacio-8: #{$espacio-8};
+  --bp-movil: #{$bp-movil};
+  --bp-tablet: #{$bp-tablet};
+  --bp-escritorio: #{$bp-escritorio};
+}

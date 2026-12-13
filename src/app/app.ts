@@ -1,12 +1,20 @@
-import { Component, signal } from '@angular/core';
+import { Component } from '@angular/core';
 import { RouterOutlet } from '@angular/router';
+import { Cabecera } from './layout/cabecera/cabecera';
+import { Pie } from './layout/pie/pie';
 
+/** Componente raíz (Standalone): esqueleto semántico header / main / footer. */
 @Component({
-  imports: [RouterOutlet],
   selector: 'app-root',
-  styleUrl: './app.scss',
+  standalone: true,
+  imports: [RouterOutlet, Cabecera, Pie],
   templateUrl: './app.html',
+  styleUrl: './app.scss',
 })
 export class App {
-  protected readonly title = signal('classic-motor');
+  /** El enlace de salto mueve el foco al <main> sin cambiar de ruta. */
+  protected saltarAlContenido(evento: Event, principal: HTMLElement): void {
+    evento.preventDefault();
+    principal.focus();
+  }
 }

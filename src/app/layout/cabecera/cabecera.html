@@ -1,0 +1,48 @@
+<header class="cabecera">
+  <div class="cabecera__contenedor">
+    <a class="cabecera__marca" routerLink="/" (click)="cerrarMenu()">
+      <svg class="cabecera__logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
+        <circle cx="32" cy="32" r="29" fill="none" stroke="currentColor" stroke-width="3" />
+        <circle cx="32" cy="32" r="22" fill="none" stroke="currentColor" stroke-width="1" />
+        <text x="32" y="40" text-anchor="middle" font-family="Georgia, serif" font-size="22" font-weight="700" fill="currentColor">CM</text>
+      </svg>
+      <span class="cabecera__textos">
+        <span class="cabecera__nombre">Classic Motor</span>
+        <span class="cabecera__subtitulo">I Rally &amp; Concentración Histórica</span>
+      </span>
+    </a>
+
+    <button
+      class="cabecera__boton-menu"
+      type="button"
+      aria-controls="menu-principal"
+      [attr.aria-expanded]="menuAbierto()"
+      (click)="alternarMenu()"
+    >
+      <span class="cabecera__icono-menu" [class.cabecera__icono-menu--abierto]="menuAbierto()" aria-hidden="true"></span>
+      <span>{{ menuAbierto() ? 'Cerrar' : 'Menú' }}</span>
+    </button>
+
+    <nav
+      id="menu-principal"
+      class="navegacion"
+      [class.navegacion--abierta]="menuAbierto()"
+      aria-label="Menú principal"
+    >
+      <ul class="navegacion__lista">
+        @for (enlace of enlaces; track enlace.ruta) {
+          <li class="navegacion__elemento">
+            <a
+              class="navegacion__enlace"
+              [routerLink]="enlace.ruta"
+              routerLinkActive="navegacion__enlace--activo"
+              ariaCurrentWhenActive="page"
+              [routerLinkActiveOptions]="{ exact: enlace.exacto }"
+              (click)="cerrarMenu()"
+            >{{ enlace.texto }}</a>
+          </li>
+        }
+      </ul>
+    </nav>
+  </div>
+</header>

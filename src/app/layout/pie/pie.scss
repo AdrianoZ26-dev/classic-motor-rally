@@ -1,0 +1,55 @@
+@use 'variables' as *;
+@use 'mixins' as *;
+
+.pie {
+  color: $color-cromo-claro;
+  background: $color-tinta;
+  border-top: 6px solid $color-cuero;
+
+  &__contenedor {
+    @include contenedor;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $espacio-5;
+    padding-block: $espacio-6;
+  }
+
+  &__titulo {
+    margin-bottom: $espacio-2;
+    font-size: $texto-md;
+    color: $color-laton;
+  }
+
+  &__texto,
+  &__direccion {
+    margin: 0;
+    font-style: normal;
+  }
+
+  &__lista {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  &__enlace {
+    color: $color-cromo-claro;
+
+    &:hover { color: $color-laton; }
+
+    &:focus-visible { @include foco($color-foco-oscuro); }
+  }
+
+  &__legal {
+    margin: 0;
+    padding: $espacio-3 $espacio-4;
+    font-family: $fuente-tecnica;
+    font-size: $texto-xs;
+    text-align: center;
+    border-top: 1px solid $color-tinta-suave;
+  }
+
+  @include desde(tablet) {
+    &__contenedor { grid-template-columns: repeat(3, 1fr); }
+  }
+}
