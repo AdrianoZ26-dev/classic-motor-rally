@@ -1,0 +1,566 @@
+[
+  {
+    "id": "bentley-4-5-litre-1929",
+    "dorsal": 3,
+    "marca": "Bentley",
+    "modelo": "4½ Litre",
+    "anio": 1929,
+    "categoria": "Preguerra",
+    "potenciaCv": 110,
+    "motor": "4 cilindros en línea, 16 válvulas",
+    "cilindradaCc": 4398,
+    "pais": "Reino Unido",
+    "velocidadMaxKmh": 148,
+    "color": "Verde carreras",
+    "piloto": "Edmund Hartley",
+    "copiloto": "Clara Ruiz",
+    "destacado": true,
+    "descripcion": "Biplaza abierto de los «Bentley Boys», con capó largo sujeto por correas de cuero y faros de gran diámetro.",
+    "imagen": "img/vehiculos/bentley-4-5-litre-1929.svg",
+    "imagenAlt": "Ilustración lateral del Bentley 4½ Litre de 1929, biplaza de preguerra de color verde carreras, con el dorsal 3",
+    "historial": [
+      {
+        "anio": 1929,
+        "hito": "Entregado nuevo a un piloto aficionado de Brooklands."
+      },
+      {
+        "anio": 1931,
+        "hito": "Participa en la carrera de resistencia del Ulster."
+      },
+      {
+        "anio": 1987,
+        "hito": "Llega a España y se restaura con piezas originales."
+      },
+      {
+        "anio": 2019,
+        "hito": "Premio a la mejor conservación en la Concentración de Aranjuez."
+      }
+    ]
+  },
+  {
+    "id": "mercedes-300-sl-1955",
+    "dorsal": 11,
+    "marca": "Mercedes-Benz",
+    "modelo": "300 SL «Alas de Gaviota»",
+    "anio": 1955,
+    "categoria": "Gran Turismo",
+    "potenciaCv": 215,
+    "motor": "6 cilindros en línea, inyección directa",
+    "cilindradaCc": 2996,
+    "pais": "Alemania",
+    "velocidadMaxKmh": 260,
+    "color": "Plata",
+    "piloto": "Lucía Ferrer",
+    "copiloto": "Tomás Ferrer",
+    "destacado": true,
+    "descripcion": "Primer coche de serie con inyección directa de gasolina. Sus puertas de apertura vertical lo convirtieron en un icono.",
+    "imagen": "img/vehiculos/mercedes-300-sl-1955.svg",
+    "imagenAlt": "Ilustración lateral del Mercedes-Benz 300 SL «Alas de Gaviota» de 1955, coupé de color plata, con el dorsal 11",
+    "historial": [
+      {
+        "anio": 1955,
+        "hito": "Matriculado en Stuttgart."
+      },
+      {
+        "anio": 1962,
+        "hito": "Participa en la Copa de los Alpes."
+      },
+      {
+        "anio": 2008,
+        "hito": "Restauración integral de chasis tubular."
+      },
+      {
+        "anio": 2024,
+        "hito": "Vencedor de categoría en el Rally de los Pirineos Clásico."
+      }
+    ]
+  },
+  {
+    "id": "porsche-356-a-1958",
+    "dorsal": 21,
+    "marca": "Porsche",
+    "modelo": "356 A Speedster",
+    "anio": 1958,
+    "categoria": "Roadster",
+    "potenciaCv": 60,
+    "motor": "Bóxer de 4 cilindros refrigerado por aire",
+    "cilindradaCc": 1582,
+    "pais": "Alemania",
+    "velocidadMaxKmh": 160,
+    "color": "Rojo Rubí",
+    "piloto": "Marta Jiménez",
+    "copiloto": "Iván Soto",
+    "destacado": false,
+    "descripcion": "Ligero y equilibrado, nacido para el mercado estadounidense con parabrisas recortado y capota mínima.",
+    "imagen": "img/vehiculos/porsche-356-a-1958.svg",
+    "imagenAlt": "Ilustración lateral del Porsche 356 A Speedster de 1958, descapotable de color rojo rubí, con el dorsal 21",
+    "historial": [
+      {
+        "anio": 1958,
+        "hito": "Exportado a California."
+      },
+      {
+        "anio": 1994,
+        "hito": "Repatriado a Europa."
+      },
+      {
+        "anio": 2016,
+        "hito": "Motor reconstruido según especificación de fábrica."
+      }
+    ]
+  },
+  {
+    "id": "jaguar-e-type-1961",
+    "dorsal": 7,
+    "marca": "Jaguar",
+    "modelo": "E-Type Serie 1 3.8",
+    "anio": 1961,
+    "categoria": "Gran Turismo",
+    "potenciaCv": 265,
+    "motor": "6 cilindros en línea XK, doble árbol",
+    "cilindradaCc": 3781,
+    "pais": "Reino Unido",
+    "velocidadMaxKmh": 241,
+    "color": "Verde carreras",
+    "piloto": "Andrés Navarro",
+    "copiloto": "Elena Prieto",
+    "destacado": true,
+    "descripcion": "Presentado en Ginebra en 1961; su capó alargado y su aerodinámica lo hicieron leyenda inmediata.",
+    "imagen": "img/vehiculos/jaguar-e-type-1961.svg",
+    "imagenAlt": "Ilustración lateral del Jaguar E-Type Serie 1 3.8 de 1961, gran turismo de color verde carreras, con el dorsal 7",
+    "historial": [
+      {
+        "anio": 1961,
+        "hito": "Unidad de los primeros 500 fabricados con capó de cierres exteriores."
+      },
+      {
+        "anio": 1965,
+        "hito": "Corre la subida a Montseny."
+      },
+      {
+        "anio": 2002,
+        "hito": "Restaurado en Coventry por especialistas de la marca."
+      },
+      {
+        "anio": 2023,
+        "hito": "Concours de Elegancia de Sevilla: segundo clasificado."
+      }
+    ]
+  },
+  {
+    "id": "austin-healey-3000-1962",
+    "dorsal": 14,
+    "marca": "Austin-Healey",
+    "modelo": "3000 Mk II",
+    "anio": 1962,
+    "categoria": "Roadster",
+    "potenciaCv": 132,
+    "motor": "6 cilindros en línea, tres carburadores SU",
+    "cilindradaCc": 2912,
+    "pais": "Reino Unido",
+    "velocidadMaxKmh": 182,
+    "color": "Azul Healey",
+    "piloto": "Pablo Medina",
+    "copiloto": "Sara Medina",
+    "destacado": false,
+    "descripcion": "Un «big Healey» de rally: robusto, sonoro y muy competitivo en las pruebas de regularidad.",
+    "imagen": "img/vehiculos/austin-healey-3000-1962.svg",
+    "imagenAlt": "Ilustración lateral del Austin-Healey 3000 Mk II de 1962, descapotable de color azul healey, con el dorsal 14",
+    "historial": [
+      {
+        "anio": 1962,
+        "hito": "Vendido en Birmingham."
+      },
+      {
+        "anio": 1970,
+        "hito": "Rally de Montecarlo histórico (clasificado 34.º)."
+      },
+      {
+        "anio": 2011,
+        "hito": "Nueva capota y tapicería de cuero Connolly."
+      }
+    ]
+  },
+  {
+    "id": "triumph-tr4-1963",
+    "dorsal": 18,
+    "marca": "Triumph",
+    "modelo": "TR4",
+    "anio": 1963,
+    "categoria": "Roadster",
+    "potenciaCv": 100,
+    "motor": "4 cilindros en línea",
+    "cilindradaCc": 2138,
+    "pais": "Reino Unido",
+    "velocidadMaxKmh": 175,
+    "color": "Blanco Marfil",
+    "piloto": "Rosa Delgado",
+    "copiloto": "Mario Delgado",
+    "destacado": false,
+    "descripcion": "Diseño de Michelotti con ventanillas de manivela, algo novedoso en los deportivos británicos de su época.",
+    "imagen": "img/vehiculos/triumph-tr4-1963.svg",
+    "imagenAlt": "Ilustración lateral del Triumph TR4 de 1963, descapotable de color blanco marfil, con el dorsal 18",
+    "historial": [
+      {
+        "anio": 1963,
+        "hito": "Primera matriculación en Londres."
+      },
+      {
+        "anio": 1999,
+        "hito": "Importado a Valencia."
+      },
+      {
+        "anio": 2018,
+        "hito": "Restauración de carrocería y pintura original."
+      }
+    ]
+  },
+  {
+    "id": "seat-600-1964",
+    "dorsal": 33,
+    "marca": "SEAT",
+    "modelo": "600 D",
+    "anio": 1964,
+    "categoria": "Berlina",
+    "potenciaCv": 25,
+    "motor": "4 cilindros en línea refrigerado por agua",
+    "cilindradaCc": 767,
+    "pais": "España",
+    "velocidadMaxKmh": 110,
+    "color": "Azul Cielo",
+    "piloto": "Javier Moreno",
+    "copiloto": "Lola Moreno",
+    "destacado": true,
+    "descripcion": "El coche que motorizó España. Pequeño, fiable y con un enorme valor sentimental.",
+    "imagen": "img/vehiculos/seat-600-1964.svg",
+    "imagenAlt": "Ilustración lateral del SEAT 600 D de 1964, berlina de color azul cielo, con el dorsal 33",
+    "historial": [
+      {
+        "anio": 1964,
+        "hito": "Sale de la fábrica de la Zona Franca de Barcelona."
+      },
+      {
+        "anio": 1975,
+        "hito": "Viaje familiar Madrid–Cádiz documentado en fotos."
+      },
+      {
+        "anio": 2014,
+        "hito": "Restauración completa por el propietario."
+      },
+      {
+        "anio": 2025,
+        "hito": "Premio del público en la Concentración de Talavera."
+      }
+    ]
+  },
+  {
+    "id": "alfa-romeo-giulia-sprint-gt-1965",
+    "dorsal": 9,
+    "marca": "Alfa Romeo",
+    "modelo": "Giulia Sprint GT",
+    "anio": 1965,
+    "categoria": "Coupé",
+    "potenciaCv": 106,
+    "motor": "4 cilindros en línea, doble árbol de levas",
+    "cilindradaCc": 1570,
+    "pais": "Italia",
+    "velocidadMaxKmh": 180,
+    "color": "Rojo Alfa",
+    "piloto": "Giulia Conti",
+    "copiloto": "Raúl Ortega",
+    "destacado": false,
+    "descripcion": "Coupé de Bertone con el famoso «scalino» en el capó y un motor de doble árbol que invita a estirar las marchas.",
+    "imagen": "img/vehiculos/alfa-romeo-giulia-sprint-gt-1965.svg",
+    "imagenAlt": "Ilustración lateral del Alfa Romeo Giulia Sprint GT de 1965, coupé de color rojo alfa, con el dorsal 9",
+    "historial": [
+      {
+        "anio": 1965,
+        "hito": "Entregado en Milán."
+      },
+      {
+        "anio": 1968,
+        "hito": "Tour de Corse (abandono por avería)."
+      },
+      {
+        "anio": 2010,
+        "hito": "Restauración mecánica completa."
+      }
+    ]
+  },
+  {
+    "id": "ford-mustang-1966",
+    "dorsal": 27,
+    "marca": "Ford",
+    "modelo": "Mustang Fastback",
+    "anio": 1966,
+    "categoria": "Coupé",
+    "potenciaCv": 225,
+    "motor": "V8 de 289 pulgadas cúbicas",
+    "cilindradaCc": 4728,
+    "pais": "Estados Unidos",
+    "velocidadMaxKmh": 190,
+    "color": "Burdeos",
+    "piloto": "Daniel Vega",
+    "copiloto": "Nuria Vega",
+    "destacado": false,
+    "descripcion": "El «pony car» original en versión fastback, con un V8 de sonido inconfundible.",
+    "imagen": "img/vehiculos/ford-mustang-1966.svg",
+    "imagenAlt": "Ilustración lateral del Ford Mustang Fastback de 1966, coupé de color burdeos, con el dorsal 27",
+    "historial": [
+      {
+        "anio": 1966,
+        "hito": "Vendido en Dearborn, Míchigan."
+      },
+      {
+        "anio": 1990,
+        "hito": "Llega a Málaga."
+      },
+      {
+        "anio": 2020,
+        "hito": "Recibe frenos de disco delanteros homologados."
+      }
+    ]
+  },
+  {
+    "id": "citroen-ds-21-1967",
+    "dorsal": 5,
+    "marca": "Citroën",
+    "modelo": "DS 21 Pallas",
+    "anio": 1967,
+    "categoria": "Berlina",
+    "potenciaCv": 109,
+    "motor": "4 cilindros en línea",
+    "cilindradaCc": 2175,
+    "pais": "Francia",
+    "velocidadMaxKmh": 175,
+    "color": "Negro Ébano",
+    "piloto": "Hélène Duval",
+    "copiloto": "Jorge Martín",
+    "destacado": true,
+    "descripcion": "La «Tiburón» con suspensión hidroneumática: un salón rodante adelantado a su tiempo.",
+    "imagen": "img/vehiculos/citroen-ds-21-1967.svg",
+    "imagenAlt": "Ilustración lateral del Citroën DS 21 Pallas de 1967, berlina de color negro ébano, con el dorsal 5",
+    "historial": [
+      {
+        "anio": 1967,
+        "hito": "Coche oficial de una prefectura francesa."
+      },
+      {
+        "anio": 1985,
+        "hito": "Comprado por un coleccionista de Burgos."
+      },
+      {
+        "anio": 2017,
+        "hito": "Sistema hidráulico renovado por completo."
+      }
+    ]
+  },
+  {
+    "id": "lancia-fulvia-coupe-1969",
+    "dorsal": 41,
+    "marca": "Lancia",
+    "modelo": "Fulvia Coupé Rallye 1.3 S",
+    "anio": 1969,
+    "categoria": "Coupé",
+    "potenciaCv": 90,
+    "motor": "V4 estrecho a 13°",
+    "cilindradaCc": 1298,
+    "pais": "Italia",
+    "velocidadMaxKmh": 175,
+    "color": "Gris Cromo",
+    "piloto": "Carlos Ibáñez",
+    "copiloto": "Ana Ibáñez",
+    "destacado": false,
+    "descripcion": "Campeón del mundo de rallies en 1972; tracción delantera y un V4 tan compacto como singular.",
+    "imagen": "img/vehiculos/lancia-fulvia-coupe-1969.svg",
+    "imagenAlt": "Ilustración lateral del Lancia Fulvia Coupé Rallye 1.3 S de 1969, coupé de color gris cromo, con el dorsal 41",
+    "historial": [
+      {
+        "anio": 1969,
+        "hito": "Matriculado en Turín."
+      },
+      {
+        "anio": 1972,
+        "hito": "Rally del RACE en manos de un piloto privado."
+      },
+      {
+        "anio": 2015,
+        "hito": "Homologado con pasaporte técnico FIA."
+      }
+    ]
+  },
+  {
+    "id": "alpine-a110-1971",
+    "dorsal": 2,
+    "marca": "Alpine",
+    "modelo": "A110 1600 S",
+    "anio": 1971,
+    "categoria": "Gran Turismo",
+    "potenciaCv": 138,
+    "motor": "4 cilindros en línea de origen Renault",
+    "cilindradaCc": 1565,
+    "pais": "Francia",
+    "velocidadMaxKmh": 210,
+    "color": "Azul Alpine",
+    "piloto": "Lorenzo Gil",
+    "copiloto": "Beatriz Gil",
+    "destacado": true,
+    "descripcion": "La «Berlinette» de fibra de vidrio y motor trasero que ganó el primer Mundial de Rallies.",
+    "imagen": "img/vehiculos/alpine-a110-1971.svg",
+    "imagenAlt": "Ilustración lateral del Alpine A110 1600 S de 1971, gran turismo de color azul alpine, con el dorsal 2",
+    "historial": [
+      {
+        "anio": 1971,
+        "hito": "Fabricado en Dieppe."
+      },
+      {
+        "anio": 1973,
+        "hito": "Rally de Montecarlo (privado)."
+      },
+      {
+        "anio": 2012,
+        "hito": "Restaurado con carrocería original."
+      },
+      {
+        "anio": 2024,
+        "hito": "Mejor tiempo en regularidad en el Rally Sierra de Madrid."
+      }
+    ]
+  },
+  {
+    "id": "porsche-911-2-4-s-1973",
+    "dorsal": 19,
+    "marca": "Porsche",
+    "modelo": "911 2.4 S",
+    "anio": 1973,
+    "categoria": "Gran Turismo",
+    "potenciaCv": 190,
+    "motor": "Bóxer de 6 cilindros refrigerado por aire",
+    "cilindradaCc": 2341,
+    "pais": "Alemania",
+    "velocidadMaxKmh": 230,
+    "color": "Naranja Sangre",
+    "piloto": "Irene Castro",
+    "copiloto": "Hugo Castro",
+    "destacado": false,
+    "descripcion": "Un 911 de primera generación con el capó trasero de aluminio y la mítica tapa de aceite en la aleta.",
+    "imagen": "img/vehiculos/porsche-911-2-4-s-1973.svg",
+    "imagenAlt": "Ilustración lateral del Porsche 911 2.4 S de 1973, gran turismo de color naranja sangre, con el dorsal 19",
+    "historial": [
+      {
+        "anio": 1973,
+        "hito": "Entregado en Zúrich."
+      },
+      {
+        "anio": 2001,
+        "hito": "Recorre la Carrera Panamericana histórica."
+      },
+      {
+        "anio": 2021,
+        "hito": "Revisión completa de motor y caja."
+      }
+    ]
+  },
+  {
+    "id": "bmw-2002-turbo-1974",
+    "dorsal": 23,
+    "marca": "BMW",
+    "modelo": "2002 Turbo",
+    "anio": 1974,
+    "categoria": "Berlina",
+    "potenciaCv": 170,
+    "motor": "4 cilindros en línea turboalimentado",
+    "cilindradaCc": 1990,
+    "pais": "Alemania",
+    "velocidadMaxKmh": 211,
+    "color": "Blanco Chamonix",
+    "piloto": "Fernando Ruiz",
+    "copiloto": "Carmen Ruiz",
+    "destacado": false,
+    "descripcion": "Primer turbo de producción europeo; sus pasos de rueda ensanchados y los colores de competición no pasan desapercibidos.",
+    "imagen": "img/vehiculos/bmw-2002-turbo-1974.svg",
+    "imagenAlt": "Ilustración lateral del BMW 2002 Turbo de 1974, berlina de color blanco chamonix, con el dorsal 23",
+    "historial": [
+      {
+        "anio": 1974,
+        "hito": "Una de las 1.672 unidades fabricadas."
+      },
+      {
+        "anio": 1996,
+        "hito": "Importado a Bilbao."
+      },
+      {
+        "anio": 2019,
+        "hito": "Turbocompresor KKK original reconstruido."
+      }
+    ]
+  },
+  {
+    "id": "volkswagen-escarabajo-1956",
+    "dorsal": 30,
+    "marca": "Volkswagen",
+    "modelo": "Escarabajo «Oval»",
+    "anio": 1956,
+    "categoria": "Berlina",
+    "potenciaCv": 30,
+    "motor": "Bóxer de 4 cilindros refrigerado por aire",
+    "cilindradaCc": 1192,
+    "pais": "Alemania",
+    "velocidadMaxKmh": 110,
+    "color": "Verde Agave",
+    "piloto": "Teresa López",
+    "copiloto": "Luis López",
+    "destacado": false,
+    "descripcion": "Versión de luneta ovalada, muy buscada por los coleccionistas por su sencillez mecánica.",
+    "imagen": "img/vehiculos/volkswagen-escarabajo-1956.svg",
+    "imagenAlt": "Ilustración lateral del Volkswagen Escarabajo «Oval» de 1956, berlina de color verde agave, con el dorsal 30",
+    "historial": [
+      {
+        "anio": 1956,
+        "hito": "Fabricado en Wolfsburgo."
+      },
+      {
+        "anio": 1980,
+        "hito": "Utilizado a diario en Asturias."
+      },
+      {
+        "anio": 2013,
+        "hito": "Restauración «concours» premiada."
+      }
+    ]
+  },
+  {
+    "id": "mg-ta-1937",
+    "dorsal": 1,
+    "marca": "MG",
+    "modelo": "TA Midget",
+    "anio": 1937,
+    "categoria": "Preguerra",
+    "potenciaCv": 50,
+    "motor": "4 cilindros en línea",
+    "cilindradaCc": 1292,
+    "pais": "Reino Unido",
+    "velocidadMaxKmh": 125,
+    "color": "Burdeos",
+    "piloto": "Arturo Sanz",
+    "copiloto": "Isabel Sanz",
+    "destacado": false,
+    "descripcion": "Pequeño biplaza de preguerra con guardabarros separados y estribos: pura esencia del automovilismo británico.",
+    "imagen": "img/vehiculos/mg-ta-1937.svg",
+    "imagenAlt": "Ilustración lateral del MG TA Midget de 1937, biplaza de preguerra de color burdeos, con el dorsal 1",
+    "historial": [
+      {
+        "anio": 1937,
+        "hito": "Vendido en Abingdon."
+      },
+      {
+        "anio": 1950,
+        "hito": "Pruebas de trial en Gales."
+      },
+      {
+        "anio": 2009,
+        "hito": "Restaurado en Madrid."
+      }
+    ]
+  }
+]
