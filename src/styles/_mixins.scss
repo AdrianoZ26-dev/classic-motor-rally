@@ -1,0 +1,45 @@
+// Mixins reutilizables. Mobile-First: los estilos base son para móvil
+// y cada media query AÑADE cambios a partir de un ancho mínimo.
+@use 'variables' as *;
+
+// @include desde(tablet) { ... }  → @media (min-width: 768px)
+@mixin desde($punto) {
+  @if $punto == movil {
+    @media (min-width: $bp-movil) { @content; }
+  } @else if $punto == tablet {
+    @media (min-width: $bp-tablet) { @content; }
+  } @else if $punto == escritorio {
+    @media (min-width: $bp-escritorio) { @content; }
+  } @else {
+    @error 'Punto de ruptura desconocido: #{$punto}';
+  }
+}
+
+// Anillo de foco visible y consistente para teclado
+@mixin foco($color: $color-foco) {
+  outline: $grosor-foco solid $color;
+  outline-offset: 3px;
+}
+
+// Contenedor centrado con ancho máximo
+@mixin contenedor {
+  width: 100%;
+  max-width: $ancho-maximo;
+  margin-inline: auto;
+  padding-inline: $espacio-4;
+
+  @include desde(tablet) { padding-inline: $espacio-6; }
+}
+
+// Texto solo para lectores de pantalla
+@mixin solo-lectores {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

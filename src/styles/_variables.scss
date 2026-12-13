@@ -1,0 +1,120 @@
+// =============================================================
+//  _variables.scss — Tokens de diseño centralizados
+//  Única fuente de verdad de colores, fuentes y espaciados.
+//  Cualquier componente los importa con:  @use 'variables' as *;
+// =============================================================
+
+// ---------- Paleta cromática ----------
+// Verde carreras (British Racing Green)
+$color-verde-carreras: #004225;
+$color-verde-oscuro: #002a17;
+$color-verde-claro: #2e6b4f;
+
+// Burdeos
+$color-burdeos: #6d1a2a;
+$color-burdeos-oscuro: #4a0f1b;
+$color-burdeos-claro: #8c2a3e;
+
+// Cuero
+$color-cuero: #8b5a2b;
+$color-cuero-oscuro: #5e3a1a;
+$color-cuero-claro: #c19a6b;
+
+// Cromados
+$color-cromo: #c9ced3;
+$color-cromo-claro: #eef0f2;
+$color-cromo-oscuro: #6b7178;
+
+// Latón (acentos, foco sobre fondos oscuros)
+$color-laton: #d9b45a;
+
+// Neutros
+$color-marfil: #f6f1e7;
+$color-papel: #fffdf8;
+$color-tinta: #1d1b18;
+$color-tinta-suave: #4a453e;
+$color-blanco: #ffffff;
+
+// Estados
+$color-exito: #1f6b3a;
+$color-error: #a3202f;
+$color-aviso: #8a5a00;
+
+// Roles semánticos
+$color-fondo: $color-marfil;
+$color-superficie: $color-papel;
+$color-texto: $color-tinta;
+$color-texto-suave: $color-tinta-suave;
+$color-primario: $color-verde-carreras;
+$color-secundario: $color-burdeos;
+$color-acento: $color-cuero;
+$color-borde: #d8cfbf;
+$color-foco: $color-burdeos;
+$color-foco-oscuro: $color-laton;
+
+// Mapa usado por la guía de estilo para pintar las muestras
+$paleta: (
+  'verde-carreras': $color-verde-carreras,
+  'verde-oscuro': $color-verde-oscuro,
+  'burdeos': $color-burdeos,
+  'burdeos-oscuro': $color-burdeos-oscuro,
+  'cuero': $color-cuero,
+  'cuero-claro': $color-cuero-claro,
+  'cromo': $color-cromo,
+  'cromo-oscuro': $color-cromo-oscuro,
+  'laton': $color-laton,
+  'marfil': $color-marfil,
+  'papel': $color-papel,
+  'tinta': $color-tinta,
+);
+
+// ---------- Tipografía ----------
+$fuente-titulos: 'Playfair Display', Georgia, 'Times New Roman', serif;
+$fuente-texto: 'Source Sans 3', 'Segoe UI', Arial, sans-serif;
+$fuente-tecnica: 'IBM Plex Mono', 'Courier New', monospace;
+
+$peso-normal: 400;
+$peso-medio: 600;
+$peso-negrita: 700;
+
+// Escala tipográfica (ratio 1.25, base 16px)
+$texto-xs: 0.8rem;
+$texto-sm: 0.875rem;
+$texto-base: 1rem;
+$texto-md: 1.25rem;
+$texto-lg: 1.563rem;
+$texto-xl: 1.953rem;
+$texto-2xl: 2.441rem;
+$texto-3xl: 3.052rem;
+
+$interlineado-titulos: 1.2;
+$interlineado-texto: 1.6;
+
+// ---------- Espaciados (múltiplos de 4px) ----------
+$espacio-1: 0.25rem;
+$espacio-2: 0.5rem;
+$espacio-3: 0.75rem;
+$espacio-4: 1rem;
+$espacio-5: 1.5rem;
+$espacio-6: 2rem;
+$espacio-7: 3rem;
+$espacio-8: 4rem;
+
+// ---------- Bordes, sombras y otros ----------
+$radio-sm: 2px;
+$radio-md: 6px;
+$radio-lg: 12px;
+$radio-redondo: 999px;
+
+$borde-fino: 1px solid $color-borde;
+$sombra-suave: 0 2px 6px rgba(29, 27, 24, 0.12);
+$sombra-media: 0 8px 24px rgba(29, 27, 24, 0.18);
+
+$transicion: 180ms ease-in-out;
+$ancho-maximo: 1200px;
+$grosor-foco: 3px;
+
+// ---------- Puntos de ruptura (Mobile-First) ----------
+$bp-movil: 375px;
+$bp-tablet: 768px;
+$bp-escritorio: 1440px;

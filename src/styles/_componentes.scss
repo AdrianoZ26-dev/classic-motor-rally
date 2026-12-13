@@ -1,0 +1,208 @@
+// Componentes base compartidos (bloques BEM globales):
+// enlace-salto, seccion, insignia, campo, alerta, dato-tecnico.
+@use 'variables' as *;
+@use 'mixins' as *;
+
+// Enlace "Saltar al contenido" (accesibilidad de teclado)
+.enlace-salto {
+  position: absolute;
+  top: -100px;
+  left: $espacio-4;
+  z-index: 100;
+  padding: $espacio-2 $espacio-4;
+  color: $color-blanco;
+  background: $color-burdeos;
+
+  &:focus {
+    top: $espacio-2;
+  }
+}
+
+.solo-lectores {
+  @include solo-lectores;
+}
+
+// Sección genérica de página
+.seccion {
+  padding-block: $espacio-7;
+
+  &__contenedor {
+    @include contenedor;
+  }
+
+  &__antetitulo {
+    margin-bottom: $espacio-2;
+    font-family: $fuente-tecnica;
+    font-size: $texto-sm;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: $color-cuero;
+  }
+
+  &__titulo {
+    max-width: 30ch;
+  }
+
+  &__intro {
+    max-width: 65ch;
+    color: $color-texto-suave;
+  }
+
+  &--oscura {
+    color: $color-marfil;
+    background-color: $color-verde-oscuro;
+  }
+
+  &--cuero {
+    background-color: #efe4d3;
+  }
+
+  @include desde(escritorio) {
+    padding-block: $espacio-8;
+  }
+}
+
+.seccion--oscura .seccion__titulo {
+  color: $color-marfil;
+}
+
+.seccion--oscura .seccion__antetitulo {
+  color: $color-laton;
+}
+
+// Insignia / etiqueta pequeña
+.insignia {
+  display: inline-block;
+  padding: 2px $espacio-2;
+  font-family: $fuente-tecnica;
+  font-size: $texto-xs;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: $color-blanco;
+  background: $color-verde-carreras;
+  border-radius: $radio-sm;
+
+  &--burdeos { background: $color-burdeos; }
+  &--cuero { background: $color-cuero; }
+  &--cromo { color: $color-tinta; background: $color-cromo; }
+}
+
+// Campo de formulario
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: $espacio-1;
+
+  &__etiqueta {
+    font-weight: $peso-medio;
+    font-size: $texto-sm;
+  }
+
+  &__control {
+    width: 100%;
+    min-height: 44px;
+    padding: $espacio-2 $espacio-3;
+    font: inherit;
+    color: $color-texto;
+    background: $color-papel;
+    border: 1px solid $color-cromo-oscuro;
+    border-radius: $radio-sm;
+    transition: border-color $transicion, box-shadow $transicion;
+  }
+
+  &__control:hover {
+    border-color: $color-tinta;
+  }
+
+  &__control:focus-visible {
+    @include foco;
+    border-color: $color-verde-carreras;
+  }
+
+  &__ayuda {
+    font-size: $texto-xs;
+    color: $color-texto-suave;
+  }
+
+  &__error {
+    font-size: $texto-sm;
+    font-weight: $peso-medio;
+    color: $color-error;
+  }
+
+  &--invalido .campo__control {
+    border-color: $color-error;
+    border-width: 2px;
+  }
+
+  &--casilla {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: flex-start;
+  }
+}
+
+.campo--casilla .campo__control {
+  width: 22px;
+  min-height: 22px;
+  margin: 2px 0 0;
+  accent-color: $color-verde-carreras;
+}
+
+.campo--casilla .campo__etiqueta {
+  flex: 1;
+  font-weight: $peso-normal;
+}
+
+// Mensaje de alerta
+.alerta {
+  padding: $espacio-4;
+  border-left: 6px solid $color-verde-carreras;
+  background: #e3eee7;
+  border-radius: $radio-sm;
+
+  &__titulo {
+    margin-bottom: $espacio-1;
+    font-family: $fuente-titulos;
+    font-size: $texto-md;
+    color: inherit;
+  }
+
+  &--exito { border-color: $color-exito; background: #e3eee7; }
+  &--error { border-color: $color-error; background: #f6e3e5; }
+  &--aviso { border-color: $color-aviso; background: #f7ecd6; }
+}
+
+// Lista de datos técnicos (definiciones)
+.dato-tecnico {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: $espacio-2;
+  margin: 0;
+
+  &__fila {
+    display: flex;
+    justify-content: space-between;
+    gap: $espacio-3;
+    padding-block: $espacio-2;
+    border-bottom: 1px dashed $color-borde;
+  }
+
+  &__nombre {
+    font-family: $fuente-tecnica;
+    font-size: $texto-sm;
+    text-transform: uppercase;
+    color: $color-texto-suave;
+  }
+
+  &__valor {
+    margin: 0;
+    font-weight: $peso-medio;
+    text-align: right;
+  }
+
+  @include desde(tablet) {
+    grid-template-columns: 1fr 1fr;
+    column-gap: $espacio-6;
+  }
+}

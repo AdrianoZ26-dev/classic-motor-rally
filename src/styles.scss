@@ -1,1 +1,7 @@
-/* You can add global styles to this file, and also import other style files */
+// Punto de entrada de estilos globales.
+// Arquitectura SCSS modular: tokens → mixins → base → componentes.
+@use 'variables';
+@use 'mixins';
+@use 'base';
+@use 'botones';
+@use 'componentes';

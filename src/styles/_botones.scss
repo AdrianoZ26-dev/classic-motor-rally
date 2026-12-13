@@ -1,0 +1,106 @@
+// Bloque BEM "boton" con modificadores de variante y tamaño.
+// Los mixins de estado se reutilizan en la guía de estilo para
+// mostrar cada estado de forma estática.
+@use 'variables' as *;
+@use 'mixins' as *;
+
+@mixin boton-hover {
+  background-color: $color-verde-oscuro;
+  border-color: $color-verde-oscuro;
+  box-shadow: $sombra-suave;
+}
+
+@mixin boton-activo {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+
+@mixin boton-deshabilitado {
+  opacity: 0.45;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+.boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: $espacio-2;
+  min-height: 44px; // área táctil mínima recomendada
+  padding: $espacio-2 $espacio-5;
+  font-family: $fuente-texto;
+  font-size: $texto-base;
+  font-weight: $peso-medio;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: $color-blanco;
+  background-color: $color-primario;
+  border: 2px solid $color-primario;
+  border-radius: $radio-sm;
+  cursor: pointer;
+  transition: background-color $transicion, border-color $transicion,
+    color $transicion, box-shadow $transicion;
+
+  &:hover,
+  &--hover {
+    @include boton-hover;
+    color: $color-blanco;
+  }
+
+  &:active,
+  &--activo {
+    @include boton-activo;
+  }
+
+  &--foco {
+    @include foco;
+  }
+
+  &:disabled,
+  &--deshabilitado {
+    @include boton-deshabilitado;
+  }
+
+  &--secundario {
+    background-color: $color-secundario;
+    border-color: $color-secundario;
+  }
+
+  &--secundario:hover {
+    background-color: $color-burdeos-oscuro;
+    border-color: $color-burdeos-oscuro;
+  }
+
+  &--contorno {
+    color: $color-verde-carreras;
+    background-color: transparent;
+  }
+
+  &--contorno:hover {
+    color: $color-blanco;
+  }
+
+  &--cromado {
+    color: $color-tinta;
+    background: linear-gradient(180deg, $color-cromo-claro, $color-cromo);
+    border-color: $color-cromo-oscuro;
+  }
+
+  &--cromado:hover {
+    color: $color-tinta;
+    background: $color-cromo;
+    border-color: $color-tinta-suave;
+  }
+
+  &--pequeno {
+    min-height: 36px;
+    padding: $espacio-1 $espacio-3;
+    font-size: $texto-sm;
+  }
+
+  &--bloque {
+    width: 100%;
+  }
+}
