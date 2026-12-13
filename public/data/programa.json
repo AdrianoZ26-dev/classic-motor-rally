@@ -7,21 +7,130 @@
     "lon": -4.1477
   },
   "cronograma": [
-    { "hora": "08:00", "titulo": "Acreditación y verificaciones técnicas", "descripcion": "Entrega de dorsales, libro de ruta y revisión de documentación de cada vehículo.", "lugar": "Explanada del Monasterio", "tipo": "logistica" },
-    { "hora": "09:00", "titulo": "Exposición estática", "descripcion": "Los vehículos participantes quedan expuestos al público en orden de dorsal.", "lugar": "Explanada del Monasterio", "tipo": "concentracion" },
-    { "hora": "09:45", "titulo": "Briefing de pilotos y copilotos", "descripcion": "Explicación del reglamento de regularidad, controles horarios y medidas de seguridad.", "lugar": "Carpa de organización", "tipo": "logistica" },
-    { "hora": "10:15", "titulo": "Salida del primer participante", "descripcion": "Salidas cada minuto por orden de dorsal desde el arco de salida.", "lugar": "Arco de salida", "tipo": "rally" },
-    { "hora": "11:30", "titulo": "Reagrupamiento en Rascafría", "descripcion": "Parada de 30 minutos y control horario junto al Monasterio de El Paular.", "lugar": "Rascafría", "tipo": "rally" },
-    { "hora": "13:30", "titulo": "Llegada a Manzanares el Real", "descripcion": "Control final de llegada y entrega de hojas de tiempos.", "lugar": "Plaza del Pueblo", "tipo": "rally" },
-    { "hora": "14:00", "titulo": "Comida de hermandad", "descripcion": "Menú castellano para participantes y acompañantes inscritos.", "lugar": "Restaurante junto al Castillo de los Mendoza", "tipo": "social" },
-    { "hora": "17:00", "titulo": "Concurso de elegancia", "descripcion": "Un jurado valora originalidad, estado de conservación y presentación.", "lugar": "Explanada del Castillo", "tipo": "concentracion" },
-    { "hora": "19:00", "titulo": "Entrega de trofeos", "descripcion": "Premios de regularidad, elegancia, vehículo más antiguo y premio del público.", "lugar": "Explanada del Castillo", "tipo": "social" }
+    {
+      "hora": "08:00",
+      "titulo": "Acreditación y verificaciones técnicas",
+      "descripcion": "Entrega de dorsales, libro de ruta y revisión de documentación de cada vehículo.",
+      "lugar": "Explanada del Monasterio",
+      "tipo": "logistica"
+    },
+    {
+      "hora": "09:00",
+      "titulo": "Exposición estática",
+      "descripcion": "Los vehículos participantes quedan expuestos al público en orden de dorsal.",
+      "lugar": "Explanada del Monasterio",
+      "tipo": "concentracion"
+    },
+    {
+      "hora": "09:45",
+      "titulo": "Briefing de pilotos y copilotos",
+      "descripcion": "Explicación del reglamento de regularidad, controles horarios y medidas de seguridad.",
+      "lugar": "Carpa de organización",
+      "tipo": "logistica"
+    },
+    {
+      "hora": "10:15",
+      "titulo": "Salida del primer participante",
+      "descripcion": "Salidas cada minuto por orden de dorsal desde el arco de salida.",
+      "lugar": "Arco de salida",
+      "tipo": "rally"
+    },
+    {
+      "hora": "11:30",
+      "titulo": "Reagrupamiento en Rascafría",
+      "descripcion": "Parada de 30 minutos y control horario junto al Monasterio de El Paular.",
+      "lugar": "Rascafría",
+      "tipo": "rally"
+    },
+    {
+      "hora": "13:30",
+      "titulo": "Llegada a Manzanares el Real",
+      "descripcion": "Control final de llegada y entrega de hojas de tiempos.",
+      "lugar": "Plaza del Pueblo",
+      "tipo": "rally"
+    },
+    {
+      "hora": "14:00",
+      "titulo": "Comida de hermandad",
+      "descripcion": "Menú castellano para participantes y acompañantes inscritos.",
+      "lugar": "Restaurante junto al Castillo de los Mendoza",
+      "tipo": "social"
+    },
+    {
+      "hora": "17:00",
+      "titulo": "Concurso de elegancia",
+      "descripcion": "Un jurado valora originalidad, estado de conservación y presentación.",
+      "lugar": "Explanada del Castillo",
+      "tipo": "concentracion"
+    },
+    {
+      "hora": "19:00",
+      "titulo": "Entrega de trofeos",
+      "descripcion": "Premios de regularidad, elegancia, vehículo más antiguo y premio del público.",
+      "lugar": "Explanada del Castillo",
+      "tipo": "social"
+    }
   ],
   "etapas": [
-    { "numero": 1, "nombre": "El Escorial – Puerto de Navacerrada", "tipo": "Enlace", "distanciaKm": 21.4, "mediaKmh": null, "salida": "10:15", "x": 60, "y": 250 },
-    { "numero": 2, "nombre": "Puerto de Navacerrada – Puerto de Cotos", "tipo": "Tramo de regularidad", "distanciaKm": 8.2, "mediaKmh": 48, "salida": "10:45", "x": 175, "y": 150 },
-    { "numero": 3, "nombre": "Puerto de Cotos – Rascafría", "tipo": "Tramo de regularidad", "distanciaKm": 17.6, "mediaKmh": 45, "salida": "11:00", "x": 270, "y": 90 },
-    { "numero": 4, "nombre": "Rascafría – Puerto de Canencia", "tipo": "Tramo de regularidad", "distanciaKm": 19.3, "mediaKmh": 46, "salida": "12:00", "x": 420, "y": 70 },
-    { "numero": 5, "nombre": "Puerto de Canencia – Manzanares el Real", "tipo": "Enlace", "distanciaKm": 32.5, "mediaKmh": null, "salida": "12:35", "x": 520, "y": 230 }
-  ]
+    {
+      "numero": 1,
+      "nombre": "El Escorial – Puerto de Navacerrada",
+      "tipo": "Enlace",
+      "distanciaKm": 21.4,
+      "mediaKmh": null,
+      "salida": "10:15",
+      "x": 60,
+      "y": 250,
+      "lugarSalida": "El Escorial"
+    },
+    {
+      "numero": 2,
+      "nombre": "Puerto de Navacerrada – Puerto de Cotos",
+      "tipo": "Tramo de regularidad",
+      "distanciaKm": 8.2,
+      "mediaKmh": 48,
+      "salida": "10:45",
+      "x": 170,
+      "y": 160,
+      "lugarSalida": "Pto. Navacerrada"
+    },
+    {
+      "numero": 3,
+      "nombre": "Puerto de Cotos – Rascafría",
+      "tipo": "Tramo de regularidad",
+      "distanciaKm": 17.6,
+      "mediaKmh": 45,
+      "salida": "11:00",
+      "x": 250,
+      "y": 110,
+      "lugarSalida": "Pto. Cotos"
+    },
+    {
+      "numero": 4,
+      "nombre": "Rascafría – Puerto de Canencia",
+      "tipo": "Tramo de regularidad",
+      "distanciaKm": 19.3,
+      "mediaKmh": 46,
+      "salida": "12:00",
+      "x": 370,
+      "y": 60,
+      "lugarSalida": "Rascafría"
+    },
+    {
+      "numero": 5,
+      "nombre": "Puerto de Canencia – Manzanares el Real",
+      "tipo": "Enlace",
+      "distanciaKm": 32.5,
+      "mediaKmh": null,
+      "salida": "12:35",
+      "x": 480,
+      "y": 110,
+      "lugarSalida": "Pto. Canencia"
+    }
+  ],
+  "meta": {
+    "nombre": "Manzanares el Real",
+    "x": 540,
+    "y": 250
+  }
 }
